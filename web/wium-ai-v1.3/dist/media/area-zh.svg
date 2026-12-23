@@ -1,0 +1,13 @@
+<svg viewBox="0 0 900 256" width="900" height="256" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="256" fill="#f2f0e7"/>
+<rect x="254" y="57" width="228" height="68" fill="#e4c999"/><rect x="482" y="57" width="228" height="68" fill="#9bc7ad"/>
+<path d="M100 40H860M100 125H860M100 210H860" fill="none" stroke="#c7c7be" stroke-dasharray="5 5"/>
+<path d="M254 40V210M482 40V210M710 40V210" stroke="#bdc2b7" fill="none" stroke-dasharray="4 5"/>
+<path d="M102 40H254V57H710V210H862" fill="none" stroke="#175949" stroke-width="4"/>
+<path d="M102 40H254V125H710V210H862" fill="none" stroke="#93571c" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="254" cy="40" r="5" fill="#174c3c"/>
+<circle cx="710" cy="57" r="5" fill="#175949"/><circle cx="710" cy="125" r="5" fill="#93571c"/>
+<circle cx="254" cy="57" r="5" stroke="#175949" stroke-width="2" fill="white"/>
+<circle cx="254" cy="125" r="5" stroke="#93571c" stroke-width="2" fill="white"/>
+<circle cx="710" cy="210" r="5" stroke="#175949" stroke-width="2" fill="white"/>
+<g font-family="Noto Sans CJK SC" font-size="19" fill="#1c3129" text-anchor="middle"><text x="50" y="46">100%</text><text x="50" y="130">50%</text><text x="50" y="216">0%</text><text x="254" y="240">9,992</text><text x="482" y="240">9,995</text><text x="710" y="240">9,998</text><text x="368" y="99">1.2</text><text x="596" y="99">1.2</text><text x="481" y="28">预测装法  ·  90%</text><text x="482" y="157">固定装法  ·  50%</text><text x="812" y="240">现金报价</text></g></svg>

@@ -1,0 +1,9 @@
+# Example inside the existing wium.ai server block.
+# Keep the existing TLS, server_name and MIME configuration.
+# Merge with existing locations rather than duplicating them.
+root /var/www/wium/current;
+index index.html;
+location / {
+    try_files $uri $uri/ =404;
+    autoindex off;
+}
