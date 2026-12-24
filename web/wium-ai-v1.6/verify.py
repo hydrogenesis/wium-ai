@@ -37,6 +37,7 @@ class Scan(HTMLParser):
         if 'download' in a:self.files.append(a['href'])
 def local():
     raw=(public/'index.html').read_text()
+    check(raw.count('<h1>')==1 and '<h1><span lang="zh-CN">AI 货币<small>非交换货币理论</small></span><span lang="en">AI Money<small>Noncommutative<br>Monetary Theory</small></span></h1>' in raw,'bilingual monograph heading')
     x=Scan();x.feed(raw)
     check(len(x.sections)==22 and x.sections[-1]=='downloads' and x.q==16 and x.take==22,'contents')
     check('□' not in raw and '人民币' not in raw and '<html lang="en">' in raw,'editorial guard')

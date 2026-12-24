@@ -82,6 +82,13 @@ def check(w):
     setval('accuracy',90)
     for lang in ['en','zh']:
         q('#'+lang+'Btn').click()
+        book='AI 货币：非交换货币理论' if lang=='zh' else 'AI Money: Noncommutative Monetary Theory'
+        assert p.title()==book+' · Jia Tian · Wium.ai'
+        assert q('meta[property="og:title"]').get_attribute('content')==book
+        assert q('h1 > span:visible').count()==1 and q('#hero .tagline > span:visible').count()==1
+        assert ''.join(q('h1').inner_text().split())==''.join(book.replace('：','').replace(':','').split())
+        assert q('h1').evaluate("h => h.scrollWidth <= h.clientWidth + 1")
+        assert p.evaluate("parseFloat(getComputedStyle(document.querySelector('.tagline')).fontSize) < parseFloat(getComputedStyle(document.querySelector('h1')).fontSize)/3")
         p.evaluate("()=>document.querySelectorAll('details').forEach(e=>e.open=true)")
         p.wait_for_timeout(100)
         assert p.evaluate('document.documentElement.scrollWidth<=window.innerWidth')
@@ -131,7 +138,7 @@ def check(w):
     p.goto(origin+'?lang=zh#sharp')
     assert q('#field details').last.get_attribute('open')!=None
     assert not errors,errors
-    print('PASS',w,'EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs'+(', six individual, two ZIP and six archive downloads byte-checked' if w in [390,1365] else ''),flush=True)
+    print('PASS',w,'EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs'+(', six individual, two ZIP and six archive downloads byte-checked' if w in [390,1365] else ''),flush=True)
     p.close()
 if __name__=='__main__':
     if not __debug__: raise RuntimeError("Run without Python optimization.")

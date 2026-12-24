@@ -24,7 +24,7 @@ MATCH style.css
 MATCH 
 MATCH ?lang=zh
 MATCH ?lang=en
-MATCH app.js?rev=5ede24d251db
+MATCH app.js?rev=f31309ef82ca
 MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pdf?rev=8fac835ffb9c
 MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pptx?rev=eeef5df5e991
 MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pdf?rev=c0000ddcd64f
@@ -41,4 +41,4 @@ MATCH downloads/Wium-Research-v1.4.zip?rev=191767b1a861
 MATCH downloads/Wium-arXiv-v1.4.zip?rev=8bd1ef5f1adc
 MATCH language.js?rev=13820d436604
 MATCH media/mark.svg?rev=97e75bc56609
-MATCH style.css?rev=d9ec49cc708e
+MATCH style.css?rev=5fce609ae0a7

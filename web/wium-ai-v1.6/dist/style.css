@@ -217,12 +217,9 @@ header nav{gap:clamp(17px,2.1vw,36px)}
 .js .answer{display:none}
 .js .solved .answer{display:block}
 html:not(.js) :is(.options,.interactive,.slipwrap,.langs,#menu){display:none!important}
-.kicker{font-size:12px;letter-spacing:.10em}
-.kicker span[lang=en]{letter-spacing:.133em}
-h1,html[lang=en] h1{font-size:clamp(44px,5vw,80px);line-height:1.13;letter-spacing:-.049em;text-wrap:initial;margin:32px 0 25px}
-h1 i{color:var(--gold);font-weight:400}
-html[lang=zh-CN] h1{font-size:clamp(42px,4.7vw,80px);letter-spacing:0;line-height:1.38}
-html[lang=zh-CN] h1 i{font-style:normal}
+#hero .tagline{font:400 clamp(14px,1.15vw,18px)/1.5 var(--font);color:var(--gold);margin:-7px 0 18px;text-wrap:balance}
+html[lang=zh-CN] #hero .tagline{letter-spacing:.045em}
+@media(max-width:700px){#hero .tagline{font-size:clamp(13px,3.6vw,15px);margin:-2px 0 13px}}
 #hero .hook,html[lang=en] #hero .hook{max-width:31em;font-size:clamp(17px,1.33vw,22px);text-wrap:pretty;line-height:1.65}
 html[lang=zh-CN] #hero .hook{max-width:26em;line-height:1.86}
 #hero{min-height:clamp(580px,45vw,738px);background:radial-gradient(ellipse 45% 105% at 79% 47%,#214d3f 0,#132f26 54%,#0d1d18 100%)}
@@ -328,8 +325,6 @@ summary:hover,summary:focus-visible{color:#785927}
 #symbols,#sources{scroll-margin-top:9px}
 html[lang=zh-CN] :is(.copy,h2,summary,.take,.options button,.paper b){line-break:strict}
 @media(max-width:1050px){
- .kicker em{display:none}.kicker{gap:10px;flex-wrap:wrap}
- .kicker span[lang=en]{font-size:10px;letter-spacing:.085em}
  .actions a{padding:0 15px;font-size:14px}
  .topbar nav{gap:14px;font-size:13px}
  .slip{padding:26px}
@@ -354,12 +349,9 @@ html[lang=zh-CN] :is(.copy,h2,summary,.take,.options button,.paper b){line-break
  .stamp{padding-bottom:10px}
  .unsigned{margin-top:16px;padding-top:11px}
  .unsigned b{font-size:33px}
- h1,html[lang=en] h1{font-size:clamp(32px,9.8vw,55px);margin:22px 0 20px}
- html[lang=zh-CN] h1{font-size:clamp(31px,10.2vw,48px)}
  html[lang=en] #hero .hook,#hero .hook{font-size:16px}
  .actions{flex-wrap:wrap;gap:10px}
  .actions a{padding-inline:15px}
- .kicker{font-size:11px;line-height:1.6}
  .byline{margin-top:16px}
  .take{font-size:16px;margin-top:26px;padding-left:15px}
  .chno{font-size:11px}
@@ -408,8 +400,6 @@ html[lang=zh-CN] :is(.copy,h2,summary,.take,.options button,.paper b){line-break
  .facts>div:nth-child(3){grid-column:1/-1}
  .vouchers button{font-size:16px}
  .stamp small{font-size:11px}
- .kicker{font-size:10px}
- .kicker span[lang=en]{font-size:9px}
  .slip{padding-inline:19px}
 }
 @media print{
@@ -441,11 +431,8 @@ html[lang=zh-CN] :is(.copy,h2,summary,.take,.options button,.paper b){line-break
 @media(max-width:390px){
  .actions{gap:8px}
  .actions a{padding-inline:10px;font-size:12px}
- html[lang=en] .kicker span[lang=en]{letter-spacing:.033em}
 }
 @media(max-width:359px){
- .kicker{max-width:100%;font-size:10px;line-height:1.3;gap:4px;justify-content:space-between;flex-wrap:nowrap}
- .kicker span[lang=en]{font-size:8px}
  .actions a{padding-inline:8px}
  .byline{gap:9px}
 }

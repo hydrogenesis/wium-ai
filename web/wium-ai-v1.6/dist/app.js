@@ -186,8 +186,9 @@ function language(english,keep){
  doc.lang=tr('zh-CN','en');
  const meta=document.querySelector('meta[name="description"]');
  if(!meta.dataset.english) meta.dataset.english=meta.content;
- meta.content=tr('次序是有价格的，而且可以测量。从一笔 100 刀的修车费开始，算清剩下的权利、周转额度和选择次序的价值。作者 Jia Tian。',meta.dataset.english);
- document.title=tr('AI 货币 · 次序的价格','AI Money · The price of order')+' · Jia Tian · Wium.ai';
+ meta.content=tr('Jia Tian 的非交换货币理论交互专著，从一笔 100 刀的修车费讲到国债与股票。',meta.dataset.english);
+ document.title=tr('AI 货币：非交换货币理论','AI Money: Noncommutative Monetary Theory')+' · Jia Tian · Wium.ai';
+ document.querySelector('meta[property="og:title"]').content=tr('AI 货币：非交换货币理论','AI Money: Noncommutative Monetary Theory');
  $('menu').setAttribute('aria-label',tr('目录','Contents'));
  pressed($('enBtn'),en);pressed($('zhBtn'),!en);
  closeMenu();update();all('.solved').forEach(feedback);
