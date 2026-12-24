@@ -1,0 +1,35 @@
+\parthead{V}{\bi{多方如何执行同一选择}{How many labels must parties share?}}{\bi{图着色与算术张量几何}{COLORING AND ARITHMETIC TENSOR GEOMETRY}}
+\tightpage
+\pbi{三种信号下，两个问题的唯一最优答案分别是 \((+,+),(+,-),(-,+)\)。每对信号至少有一道题的答案相反。若必须先发标记、再看问题，接收方至少要能分辨 3 种标记。}
+{Three signals give unique optimal answers \((+,+),(+,-),(-,+)\) to two questions. Every pair disagrees somewhere. Sending the label before seeing the question requires at least three distinct labels.}
+\sub{\bi{能否合并两种信号？}{When can two signals share a label?}}
+\bi{信号 \(S\) 的支撑集与获准的二选一问题集 \(Q\) 都有限且非空。接收方只能看标记和问题，必须答对，平手可任选。令 \(\G=\sigma(S)\)，对每道题用定理 3 的收益差 \(D_q\)。若两信号在某题上严格偏好相反，就在冲突图 \(G\) 中连边。\mref{3}}
+{Signal support and the set \(Q\) of binary questions are finite and nonempty. The receiver sees only the label and the question and must choose optimally. Ties are free. Put \(\G=\sigma(S)\) and use the payoff differences \(D_q\) of Theorem 3. Opposite strict preferences create an edge in \(G\).\mref{3}}
+\[
+ m_q(s)=\EE[D_q\mid S=s],\qquad
+ s\sim_G s'\quad\Longleftrightarrow\quad \exists q\in Q:\ m_q(s)m_q(s')<0 .
+\]
+\theo{8}{\bi{最小共同标记}{The smallest common alphabet}}
+\bi{记最少标记数为 \(d\)。若 \(k\ge2\) 方复制同一标记，用标准基 \(e_j\) 构造相等张量。则}{Let \(d\) be the minimum number of labels. For \(k\ge2\) copies of the same label, the equality tensor in the standard basis satisfies}
+\focus{\Gamma_d=\sum_{j=1}^d e_j^{\otimes k},\qquad
+ \operatorname{rank}\Gamma_d=d=\chi(G),\qquad
+ d>1\ \Longleftrightarrow\ \exists q:\cI_\G(D_q)>0 .}
+\pf\bi{邻点不能共用标记。同色内每题至多有一种严格偏好，故一个答案足够。有边等价于某题增益为正。沿首因子展开有 \(d\) 个线性无关的行，上式又给出 \(d\) 项分解，故秩为 \(d\)。}
+{Neighbors require different labels. Each color has at most one strict preference per question, so one answer works. An edge means positive gain for some question and conversely. Flattening the first factor gives \(d\) independent rows, and the displayed sum attains that rank.}
+\sub{\bi{从标记数到几何权重}{From label count to geometric weight}}
+\bi{将三方放在边长 1 的等边三角形 \(P\) 上。按文献 [4] 的定义，权重等于凸包半周长乘以标记数的二进对数。此处 \(d=3\)。}
+{Place three parties at the vertices \(P\) of a unit equilateral triangle. For \(d=3\), the geometric weight in [4] is}
+\[
+ \omega=\tfrac12\operatorname{per}(\operatorname{conv} P)\log_2 d
+ =\tfrac32\log_2 3\simeq2.377.
+\]
+\pin{外部下界}{External bound}
+\bi{令 \(Y=\Gamma_d\)，\(Y^{\otimes n}=Z_n+G_n+L_n\)。设 \(Z_n\) 为 \(2^{o(n)}\) 项之和，各项由两点连线的张量积经逐点线性映射得到。逐项要求下式，\(b_n\ge0,q_n\ge1\) 为整数。}
+{Let \(Y=\Gamma_d\), \(Y^{\otimes n}=Z_n+G_n+L_n\). Write \(Z_n\) as a sum of \(2^{o(n)}\) products of pairwise wires under local linear maps. Require entrywise, for integers \(b_n\ge0,q_n\ge1\),}
+\[
+ (Z_n)_\alpha\in 2^{-b_n}\ZZ,\quad (G_n)_\alpha\in 2^{q_n}\ZZ,\quad
+ b_n/q_n\to0,\qquad \|L_n\|_F/\|Y\|_F^n\to0 .
+\]
+\pbi{据 [4] 定理 1.1 及推论 1.2，至少一项的加权线长不小于 \(n\omega-o(n)\)。每根线按长度乘维数的二进对数计。两个极限是相对有限误差估计的附加条件，与原推论一致。另见 [9] 定理 4.1。}
+{By [4, Thm. 1.1 and Cor. 1.2], some term has weighted wire length at least \(n\omega-o(n)\). A wire counts its length times the binary log of its dimension. Both limits go beyond the finite estimate and match the corollary. See [9, Thm. 4.1].}
+\fin{\bi{定理 8 的证明独立于外部下界。[4] 是无同行评审记录的预印本。本文未独立验证该下界，实际通信成本须另测。}{Theorem 8 is independent of [4]. This preprint has no peer review on record. Its bound has not been independently verified here. Network costs require measurement.}}

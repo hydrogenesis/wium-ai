@@ -1,0 +1,37 @@
+\parthead{VII.2}{\bi{怎样检验一次改进}{What counts as an improvement?}}{\bi{第七节续\quad 实证设计与文献}{SECTION VII CONTINUED \quad DESIGN AND SOURCES}}
+\tightpage
+\pbi{若两种固定次序的平均价值是 70 和 60，智能策略为 72，另有成本 3，净收益为 \(72-70-3=-1\)。若报价中已包含这 3，就不能再扣。}
+{Suppose the fixed orders are worth 70 and 60 on average and the policy is worth 72. With an additional cost of 3, the net gain is \(72-70-3=-1\). Deduct that cost only if valuations exclude it.}
+\pin{可拒绝的限制}{A testable restriction}
+\bi{假定对每一对不同估值，策略选中较高者的条件概率恒为 \(q\)，结果只是二者之一。只有报价落在两者之间时，选择才改变是否接受。因此}
+{Suppose the policy picks one of the two values and, conditional on any unequal pair, picks the higher with probability \(q\). Only fees between the values can change acceptance. Thus}
+\[
+ 2a_J(c)-a_+(c)-a_-(c)=(2q-1)\Pr\{\min(V_+,V_-)< c\le\max(V_+,V_-)\}.
+\]
+\pbi{若 \(q>1/2\)，左侧应非负。另将互不影响的清算网络随机分组，对照当前排程、内嵌智能体与同等信息和权限的外部调度。\mref{6} 比较借款峰值、工资到账、净实际增加值和全部成本。若只改善到账，供给假说就缺少支持。}
+{If \(q>1/2\), the left side must be nonnegative. Separately, randomize isolated networks across current scheduling, an embedded agent and an external scheduler with equal data and authority.\mref{6} Track peak debt, payroll, net real value added and all costs. Faster payment alone leaves the supply claim unsupported.}
+\sub{\bi{参考文献与版本说明}{References and editions}}
+{\sffamily\color{muted}\fontsize{9.25}{12.3}\selectfont\bi{网页与题录查阅于 2026 年 12 月 24 日。点击标题打开来源。}{Web pages and records accessed 24 December 2026. Select a title to open the source.}\par}
+\begingroup
+\setlength{\parskip}{4.7pt}
+\newcommand{\entry}[2]{\par\noindent\hangindent=23pt\hangafter=1\makebox[23pt][l]{\plex\color{rust}\bfseries\fontsize{9.5}{11.5}\selectfont [#1]}#2\par}
+\romantext\fontsize{10.25}{12.6}\selectfont\raggedright
+\entry{1}{David Blackwell (1953). \href{https://doi.org/10.1214/aoms/1177729032}{Equivalent Comparisons of Experiments}. \textit{Annals of Mathematical Statistics} 24(2), 265–272.}
+\entry{2}{Michael Taylor (2021). \href{https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2021/03/liegp.pdf}{Introduction to Lie Groups}. Based on Math 773 lectures, Department of Mathematics, University of North Carolina at Chapel Hill. Preface and chs. 1, 3.}
+\entry{3}{H. S. Witsenhausen (1976). \href{https://doi.org/10.1109/TIT.1976.1055607}{The Zero-Error Side Information Problem and Chromatic Numbers}. \textit{IEEE Transactions on Information Theory} 22(5), 592–593. DOI 10.1109/TIT.1976.1055607.}
+\entry{4}{OpenAI (2026). \href{https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md}{Arithmetic Tensor Geometry}. OpenAI Math Release preprint. Manuscript dated 9 December, repository edition of 11 December 2026. \href{https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex}{Theorem 1.1 and Corollary 1.2, original source, lines 219–283}. See also [9].}
+\entry{5}{U.S. Bureau of Economic Analysis (2009). \href{https://www.bea.gov/help/faq/513}{What Is an Implicit Price Deflator?} FAQ 513, 19 March.}
+\entry{6}{Rodney Garratt, Morten Linnemann Bech, Marko Nanut Petrič and Caner Ates (2025). \href{https://www.bis.org/publications/working-paper-1318-auction-based-liquidity-saving-mechanisms}{Auction-Based Liquidity Saving Mechanisms}. BIS Working Papers 1318, 16 December.}
+\entry{7}{U.S. Department of the Treasury (n.d.). \href{https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/debt-limit}{Debt Limit}. Borrowing authority for existing obligations.}
+\entry{8}{Peter Praet (2014). \href{https://www.ecb.europa.eu/press/key/date/2014/html/sp140703.en.html}{Current Issues of Monetary Policy}. Speech at the 8th Kiel Institute Summer School on Economic Policy, \textit{Reassessing Monetary Policy}, Kiel, Germany, 3 July. \href{https://www.bis.org/speeches/20140704-current-issues-monetary-policy}{BIS archive}.}
+\entry{9}{Pengbin Feng (2026). \href{https://arxiv.org/abs/2612.21913v1}{Arithmetic Tensor Geometry and the Cost of Sharing Information}. \mbox{arXiv:2612.21913v1}, 14 December. See \href{https://arxiv.org/pdf/2612.21913\#page=25}{Theorem 4.1, pp. 25–26}, and the provenance note on p. 5.}
+\endgroup
+\par\noindent{\sffamily\bfseries\color{pine}\fontsize{9.4}{11.9}\selectfont\bi{原始文稿与独立解读}{Original manuscript and independent exposition}\par}
+\addvspace{3pt}{\plex\color{pine}\fontsize{8.9}{10.6}\selectfont\raggedright
+\href{https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex}{https://raw.githubusercontent.com/openai/math/main/preprints/\allowbreak{}Arithmetic-tensor-geometry-December-11-2026/build/main.tex}\par
+\href{https://arxiv.org/abs/2612.21913v1}{https://arxiv.org/abs/2612.21913v1}\par}
+{\sffamily\color{muted}\fontsize{9.45}{13.5}\selectfont
+\bi{文献 [9] 记载，OpenAI 将该稿归于内部 AI 模型，仓库没有列出同行评审记录。该文转述了 [4] 的下界。}{Feng [9] reports that OpenAI attributes [4] to an internal AI model and that the repository records no peer review. Theorem 4.1 of [9] restates that bound.}\par}
+\vfill
+{\color{light}\rule{\linewidth}{.55pt}\par}
+{\sffamily\color{muted}\fontsize{9.4}{12}\selectfont\bi{致谢}{Acknowledgments}\hspace{9pt}{\romantext\itshape Zhengliang Li, Xu Zhang, Shan Yu}\par}

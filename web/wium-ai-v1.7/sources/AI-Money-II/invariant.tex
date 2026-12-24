@@ -1,0 +1,26 @@
+\parthead{VIII}{\bi{额度在途中，谁还能用？}{Who can use a limit in transit?}}{\bi{中央授权与分散执行}{PUBLIC AUTHORITY AND LOCAL EXECUTION}}
+\sr{总额度 100，已用 70。甲把余下 30 中的 20 转给乙。如果乙先获准使用，甲仍能动用 30，两家就能合计占用 120。}
+{Of a limit of 100, 70 is in use. A sends B 20 of the remaining 30. If B can draw before A loses access, the two offices could commit 120.}
+\fact{委托范围}{Scope of delegation}
+\sr{本设计仅委托合格机构的智能体核验抵押品和调度额度。政策利率、总量、监管与紧急放贷权限仍归法定机构。\mref{13–15} 规则冲突或授权到期时停止新增动用，保留记录供人工复核。}
+{Agents at eligible institutions would check collateral and schedule draws. Public bodies retain rate setting, aggregate limits, supervision and emergency powers.\mref{13–15} Conflicting or expired authority blocks new draws and triggers human review.}
+\sub{\bi{每笔变更不可拆开执行}{Atomic ledger entries}}
+\sr{固定额度 \(M\)。在第 \(t\) 次记账后，机构 \(i\) 的可用额度为 \(f_{i,t}\)，已占用额度 \(x_{i,t}\) 含不可撤销承诺。把未分配额度计入储备账户。\(P_t\) 记录在途编号、两端和金额 \(a_k\)。各项均非负。初始可用合计为 \(M\)，已用与在途均为零。}
+{Fix \(M\). After entry \(t\), office \(i\) has free capacity \(f_{i,t}\) and usage \(x_{i,t}\) including binding commitments. A reserve holds unallocated capacity. Pending records \(P_t\) identify both parties and amount \(a_k\) by key \(k\). All balances are nonnegative. At \(t=0\) all \(M\) is free.}
+\sr{冲突操作须可串行化，检查与记账原子完成。每笔金额为正且不超过转出余额。为每笔指令分配唯一编号，处理后永久留存。拒绝、重复或无效指令均不改变余额。}
+{Serialize conflicts. Check and post atomically. Require positive, fully covered amounts. Retain unique instruction IDs. Rejections and duplicates change nothing.}
+\fact{动用与归还}{Draw and repayment}
+\sr{核实资格后，新增动用额不超过需求、可用额度和未占用抵押品折后值三者的最小值 \(c_i\)。从可用转为已用。仅在确认清偿后反向转回。}
+{For eligible borrowers cap a draw at \(c_i\), the least of demand, free capacity and the haircut value of unencumbered collateral. Move free to used. Reverse only upon confirmed repayment.}
+\fact{转出与结清}{Transfer and closure}
+\sr{先扣转出方可用额度，同时建立唯一在途记录。结清时须一次性消耗记录，给收方入账或经授权退回原方，二选一。超时本身不解锁。}
+{Debit the sender and create one fresh pending record together. Consume it once to credit the recipient or refund the sender with authorization. Timeout alone releases nothing.}
+\theo{7}{\bi{每次记账后总额度守恒}{Conservation after every execution prefix}}
+\sr{对任意合法执行序列的每个前缀，三项之和不变，已用额度不越界。}{Every prefix of a valid execution conserves the limit and bounds usage.}
+\focus{\forall t\ge0,\qquad
+ \sum_i(f_{i,t}+x_{i,t})+\sum_{k\in P_t}a_k=M
+ ,\qquad \sum_i x_{i,t}\le M.}
+\pf\bi{初始成立。假设第 \(t\) 步成立。按可用、已用、在途排列，动用或还款使三项合计分别变化 \(\pm(-a,a,0)\)，转出变化 \((-a,0,a)\)，结清变化 \((a,0,-a)\)，其余为零。每步增量和为零，余额检查保证非负，故第 \(t+1\) 步仍成立。}{At \(t=0\) the identity holds. Assume it at \(t\). In free, used and pending totals, draws and repayments give \(\pm(-a,a,0)\), sends give \((-a,0,a)\), closures give \((a,0,-a)\) and other steps give zero. Each vector sums to zero. Balance checks preserve nonnegativity. Both claims follow at \(t+1\).}
+\fact{延迟与违约}{Delay and default}
+\sr{转账可能长期未决。违约时，未清偿额继续占用额度，损失分摊由有权机构决定。}{A transfer may stall. Unpaid defaults still use capacity. Public authorities determine who bears losses.}
+\fin{\bi{转出前为 \((30,70,0)\)，转出后为 \((10,70,20)\)，到账后为 \((30,70,0)\)。重试不会再加 20。首次结清已消耗在途记录。}{The totals move from \((30,70,0)\) to \((10,70,20)\) to \((30,70,0)\). A retry adds nothing. Only the first closure consumes the record.}}

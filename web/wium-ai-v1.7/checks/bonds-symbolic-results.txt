@@ -1,0 +1,10 @@
+UNSAT T2: split of one source, two children and two policies
+UNSAT T2: equality iff common maximizer for those two children
+UNSAT T7: initial ledger
+UNSAT T7: draw
+UNSAT T7: repayment
+UNSAT T7: send
+UNSAT T7: receipt
+UNSAT T7: refund
+UNSAT T7: rejected, invalid, duplicate or delayed
+No counterexample for these arithmetic claims under the stated guards.

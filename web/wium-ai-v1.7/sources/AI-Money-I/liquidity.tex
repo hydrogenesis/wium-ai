@@ -1,0 +1,45 @@
+\parthead{III}{\bi{债务上限与资金周转}{Debt ceilings and liquidity}}{\bi{次序与借款峰值}{ORDER AND PEAK BORROWING}}
+\begingroup\setlength{\parskip}{4.0pt}\setlength{\abovedisplayskip}{4.4pt}\setlength{\belowdisplayskip}{4.4pt}\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3.3pt}
+\bi{手中有 20，今天付 100、收 70。先付要借 80，先收只借 10。若可用额度为 30，只有先收才能结清。政府还受法定债限约束，调序须有授权。\mref{7}}
+{With 20 in hand, pay 100 and receive 70. Paying first takes 80 of credit, collecting first takes 10. A line of 30 works only if the receipt comes first. Governments must also respect legal deadlines and borrowing authority.\mref{7}}
+
+\sub{\bi{把一串收付写成两个数}{Two numbers describe a sequence}}
+\bi{期初现金为 \(b\ge0\)，债务上限减去已占用额度为 \(H\ge0\)。假定额度内可随借随还，不计息费。收款为正，付款为负，金额固定，次序须符合期限和授权。对 \(w=(z_1,\ldots,z_n)\)，定义净流入 \(s_w\)、最低初始资金 \(r_w\) 和最低借款峰值 \(h_w\)。}
+{Let \(b\ge0\) be cash and \(H\ge0\) unused borrowing authority. Assume instant, costless draws and repayment. Fix receipts (positive), payments (negative) and all timing and legal constraints. For \(w=(z_1,\ldots,z_n)\), define net inflow \(s_w\), minimum initial liquidity \(r_w\) and minimum peak borrowing \(h_w\).}
+\[
+ s_w=\sum_{j=1}^n z_j,\qquad r_w=\max_{0\le k\le n}\left(-\sum_{j=1}^k z_j\right),
+ \qquad h_w=(r_w-b)_+ .
+\]
+\bi{空前缀计零。只借当下缺口，回款即还，可达到下界。整批结清当且仅当 \(h_w\le H\)。}
+{Include the empty prefix. Each shortfall must be covered. Drawing only the deficit and repaying from receipts attains the bound. Settlement succeeds exactly when \(h_w\le H\).}
+
+\theo{4}{\bi{清偿算子的交换律}{A commutation law for settlement}}
+\bi{资金算子 \((s_w,r_w)\) 在 \(x\ge r_w\) 时把 \(x\) 变为 \(x+s_w\)，否则记为失败并终止。两批允许换序的收付 \(u,v\) 按下式合成。}
+{The operator \((s_w,r_w)\) takes \(x\) to \(x+s_w\) if \(x\ge r_w\) and halts in failure otherwise. For two batches \(u,v\) that may be interchanged, composition gives}
+\focus{(s_u,r_u)\star(s_v,r_v)
+ =\big(s_u+s_v,\ \max\{r_u,\,r_v-s_u\}\big).}
+\bi{两者交换当且仅当 \(\max\{r_u,r_v-s_u\}=\max\{r_v,r_u-s_v\}\)。若两批各自平衡，\mbox{\(s_u=s_v=0\)}，交换律就严格成立。}
+{They commute exactly when \(\max\{r_u,r_v-s_u\}=\max\{r_v,r_u-s_v\}\). In particular, individually balanced batches with \(s_u=s_v=0\) commute exactly.}
+
+\pf\bi{须有 \(x\ge r_u\) 且 \(x+s_u\ge r_v\)。取所需最小值即得合成式。换序不改变净流入。两批各自平衡时，两个方向的门槛都等于 \(\max\{r_u,r_v\}\)。}
+{We need \(x\ge r_u\) and \(x+s_u\ge r_v\). Minimize \(x\) to get the rule. Reversal preserves net inflow. For balanced batches both thresholds equal \(\max\{r_u,r_v\}\).}\qend
+
+\theo{5}{\bi{借款额度的三个区间}{Three ranges of borrowing capacity}}
+\bi{在全部合法次序组成的非空有限集上，记 \(h_-=\min_w h_w\)、\(h_+=\max_w h_w\)。}
+{Over the nonempty finite set of eligible orders put \(h_-=\min_w h_w\) and \(h_+=\max_w h_w\).}
+\[
+\begin{aligned}
+ H<h_- &\quad \bi{\text{任何次序都无法结清。}}{\text{No order settles the batch.}}\\
+ h_-\le H<h_+ &\quad \bi{\text{能否结清取决于次序。}}{\text{Success depends on order.}}\\
+ H\ge h_+ &\quad \bi{\text{所有次序都能结清，期末净额相同。}}{\text{All orders settle with the same closing net position.}}
+\end{aligned}
+\]
+\pf\bi{将 \(h_w\le H\) 分别用于两个极值。成功时，期末现金减新增未还借款恒等于 \(b+\sum_j z_j\)。若还要核对时点或借款峰值，次序仍可能有别。}
+{Apply \(h_w\le H\) at both extrema. On success, closing cash less new debt outstanding is always \(b+\sum_j z_j\). Timing and peak borrowing may still distinguish the paths.}\qend
+\par\headin{\bi{次序的代价}{The cost of ignoring order}}\bi{若不区分次序，要多留 \(\kappa=h_+-h_-\) 的额度。本例为 70，费用另算。}
+{To settle in any order takes \(\kappa=h_+-h_-\) more borrowing capacity than the best order requires. Here the extra line is 70. Its financing cost is a separate quantity.}
+
+\fin{\bi{若允许任意次序，设总付款 \(P\)、总收款为 \(R\)。先收后付得 \(h_-=(P-R-b)_+\)，先付后收得 \(h_+=(P-b)_+\)。调序能省周转资金，填不了净缺口。}
+{With unrestricted order, receipts \(R\) first give \(h_-=(P-R-b)_+\), payments \(P\) first give \(h_+=(P-b)_+\). Sequencing cannot close a net funding gap.}}
+
+\par\endgroup

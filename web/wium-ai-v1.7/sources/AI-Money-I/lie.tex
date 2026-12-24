@@ -1,0 +1,15 @@
+\sub{\bi{李群作用于状态，导数作用于函数}{A Lie group acts on states}}
+\pbi{先加 1 再翻倍与先翻倍再加 1 相差 1。现在把加数和倍数分别改为 \(t,e^t\)。}{Swapping “add 1” and “double” changes the result by 1. Now add \(t\) and scale by \(e^t\).}
+\bi{在可逆部分，设矩阵李群光滑右作用于有限维状态流形 \(X\)，且 \(f\in C^\infty(X)\)。\mref{2} 对李代数元素 \(a,b\)，定义拉回及其导数}{On the reversible sector a matrix Lie group acts smoothly on the right of a finite-dimensional state manifold \(X\). Let \(f\in C^\infty(X)\).\mref{2} For Lie algebra elements \(a,b\), define}
+\[
+ U_t f(x)=f(x\cdot e^{ta}),\qquad Af=\left.\frac{d}{dt}U_t f\right|_{t=0},
+ \qquad (V_t,B)\ \bi{\text{同理由 }b\text{ 定义。}}{\text{likewise for }b.}
+\]
+\theo{7}{\bi{智能选择的二阶项}{The second-order value of choice}}
+\bi{固定 \(\G\)。初态 \(\xi\) 取有限个值。两种次序在小 \(t\) 下均可行。令 \(D_t=([U_t,V_t]f)(\xi)\)，\(H=((AB-BA)f)(\xi)\)。则}{Fix \(\G\). Let \(\xi\) have finite support and both orders be feasible for small \(t\). Set \(D_t=([U_t,V_t]f)(\xi)\) and \(H=((AB-BA)f)(\xi)\). Then}
+\focus{D_t=t^2 H + O(t^3),\qquad \lim_{t\to0}\frac{\cI_\G(D_t)}{t^2}=\cI_\G(H).}
+\pf\bi{对两条路径上的 \(f\) 作泰勒展开。相减只剩二阶混合项 \(ABf-BAf\) 和余项。支撑有限，余项界一致，故 \(D_t/t^2\to H\) 于 \(L^1\)。定理 3 的公式由条件期望的压缩性而连续，且正齐次，故得极限。}
+{Taylor-expand \(f\) along both paths. Only the mixed difference \(ABf-BAf\) survives at second order. The remainder is uniform on finite support, so \(D_t/t^2\to H\) in \(L^1\). The gain in Theorem 3 is continuous by \(L^1\) contraction and positively homogeneous.}
+\pbi{上例中 \(A=\partial_x,\ B=x\partial_x\)。取 \(f=x^2/2\)，则 \([A,B]f=x\)。若信号揭示等概率的 \(\xi=\pm1\)，二阶系数为 \(1/2\)。若矩阵 \(a,b\) 交换，两条路径则完全相同。}
+{Here \(A=\partial_x,\ B=x\partial_x\). For \(f=x^2/2\), \([A,B]f=x\). If the signal reveals equiprobable \(\xi=\pm1\), the gain coefficient is \(1/2\). When the matrices \(a,b\) commute, the paths agree exactly.}
+\fin{\bi{连通群连续作用于离散格时，轨道只有一个点。不可逆的清偿仍由幺半群描述。}{A continuous action of a connected group on a discrete lattice has singleton orbits. The settlement monoid also admits irreversible steps.}}

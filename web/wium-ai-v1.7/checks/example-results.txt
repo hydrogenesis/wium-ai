@@ -1,0 +1,6 @@
+PASS repair, billing, meals, storage and all 161 label examples
+PASS information gain in 2187 three-signal scenarios
+PASS 1728 liquidity paths in both orders
+PASS fiscal ratio, two-state price and bounds in 19285 including empty and endpoint cases
+PASS 121 equity checks, joint claims, production and randomized quote examples
+PASS 5000 joint-target and 500 finite-horizon checks with exact fractions

@@ -1,0 +1,7 @@
+PASS 390 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs, six individual, two ZIP and six archive downloads byte-checked
+PASS 1365 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs, six individual, two ZIP and six archive downloads byte-checked
+PASS 320 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 768 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 900 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 1024 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 1440 v1.7 EN and ZH, original book titles, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs

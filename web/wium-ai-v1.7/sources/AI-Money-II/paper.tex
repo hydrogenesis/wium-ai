@@ -1,0 +1,200 @@
+\input{cover}\input{diagnosis}
+\parthead{I}{\bi{政府为何越借越难}{When refinancing becomes harder}}{\bi{问题与约束}{THE FISCAL CONSTRAINT}}
+\sr{借款让未来收入可以在今天使用。危险在于，到期日由旧契约决定，新借款的价格却由到期时的市场决定。税收下滑、利率上升和大量债务同时到期，可能迫使政府在最不利的时候筹款。}
+{Borrowing puts future income to work today. An old contract fixes when principal falls due. The market at that date determines the cost of refinancing. Falling receipts, rising rates and clustered maturities can force borrowing at the worst time.}
+\sub{\bi{票息、再融资与债务上限}{Coupons, refinancing and the debt ceiling}}
+\sr{美国固定利率国债的票息在发行时确定。市场收益率上升先影响旧债价格，再通过新发和续借影响财政成本。浮息债和通胀保值债券已有不同的调整规则。\mref{1} 美国债务上限限制为履行既有义务而举债的权限，调整上限本身不批准新支出。\mref{2}}
+{A U.S. fixed-rate note keeps its original coupon. Rising yields change its market price and affect fiscal costs through new borrowing and rollover. Floating-rate notes and inflation-protected securities already have adjustment rules.\mref{1} The U.S. debt limit restricts borrowing to meet existing obligations. Raising it grants no new spending authority.\mref{2}}
+\sr{设 \(D_t\) 为期末债务，\(i_t\) 为本期存量债务的有效名义利率，\(S_t\) 为不含利息的财政盈余。先忽略估值调整和资产交易。令 \(Y_t\) 为名义产出，\(g_t=Y_t/Y_{t-1}-1\)，\(d_t=D_t/Y_t\)。\mref{3}}
+{Let \(D_t\) denote closing debt, \(i_t\) the effective nominal rate on opening debt and \(S_t\) the primary surplus. Abstract from valuation changes and asset transactions. Write \(Y_t\) for nominal output, \(g_t=Y_t/Y_{t-1}-1\) and \(d_t=D_t/Y_t\).\mref{3}}
+\[
+ D_t=(1+i_t)D_{t-1}-S_t,\qquad
+ d_t-d_{t-1}=\frac{i_t-g_t}{1+g_t}d_{t-1}-\frac{S_t}{Y_t}.
+\]
+\sr{对正债务，利率高于增长率时，若初级盈余补不上差额，债务率就会上升。即便债务率下降，名义债务也可能触及固定上限。两项检验都要做。}
+{For positive debt, if rates exceed growth and the primary surplus falls short, the debt ratio rises. Nominal debt can reach a fixed ceiling even as the debt ratio falls. Each test matters.}
+\theo{1}{\bi{每个到期日都要能过关}{A test at every payment date}}
+\sr{沿给定路径令 \(R_t=\prod_{j=1}^t(1+i_j)>0\)，\(R_0=1\)。在上述单一债务口径下，前 \(T\) 期逐期满足上限 \(D_{\max,t}\) 的充要条件是}
+{On a given path put \(R_t=\prod_{j=1}^t(1+i_j)>0\), with \(R_0=1\). When this same stock is subject to caps \(D_{\max,t}\), all limits through \(T\) hold exactly when}
+\focus{D_0\le \min_{1\le t\le T}\left\{\sum_{j=1}^{t}\frac{S_j}{R_j}+\frac{D_{\max,t}}{R_t}\right\}.}
+\pf\bi{递推式除以 \(R_t\) 后求和得 \(D_t/R_t=D_0-\sum_{j\le t}S_j/R_j\)。逐期代入 \(D_t\le D_{\max,t}\)，取最小值。逆推即得充分性。}{Divide the recursion by \(R_t\) and sum to get \(D_t/R_t=D_0-\sum_{j\le t}S_j/R_j\). Substitute each bound \(D_t\le D_{\max,t}\) and take the minimum. Every step reverses.}\qend
+\fact{长期约束}{Long horizon}
+\sr{若另要求 \(D_t/R_t\to0\)，初始债务须由未来初级盈余现值覆盖。调息可改变最紧的日期。持续的净缺口仍须靠收入、支出或经授权的重组解决。}
+{With the additional condition \(D_t/R_t\to0\), discounted primary surpluses must cover initial debt. Rescheduling can change the binding date. A persistent deficit still requires revenue, spending changes or an authorized restructuring.}
+\fact{借债和发股}{Debt and equity}
+\sr{企业发行股票不会自动增加国债。两者通过税基、资产负债表和政府担保发生联系。任何担保都须单列其触发条件与最大损失。}
+{Corporate share issues do not mechanically raise sovereign debt. Links run through taxes, balance sheets and public guarantees. Each guarantee needs its own trigger and maximum loss disclosure.}
+\fin{\bi{期初债务 100，利率 5\%，初级盈余 3，期末债务为 \(105-3=102\)。若当期上限为 101，差额 1 就足以让本期越界。}{Start with debt of 100. At 5\% interest and a primary surplus of 3, closing debt is \(105-3=102\). A ceiling of 101 leaves a breach of 1 on that date.}}
+\parthead{II}{\bi{票面是一项受约束的权力}{The authority written into a security}}{\bi{三权分立与执行}{SEPARATION OF POWERS}}
+\sr{第一篇把货币写成对经济状态的作用。\mref{4} 本文把同一语言扩展到证券。“票面”指完整的权利条款。债券仍有本金，股票可以没有面值。算子表达持有人和发行人各自能做什么。}
+{The first paper treats money as an action on economic states.\mref{4} Here the face of a security means its full terms. A bond still has principal and a share can have no par value. The operator specifies what the issuer and the holder can each do.}
+\sub{\bi{四条公理}{Four axioms}}
+\axi{1}{\bi{授权}{Authority}}\sr{法律、章程、契约和已生效的裁判共同限定可行行动集 \(\mathcal A_t(x)\)。代理人只能在委托范围内行动。无权行动时保留原权利并记录拒绝原因。}{Law, charter, contract and binding judgments restrict the set \(\mathcal A_t(x)\). A delegate acts only within its mandate. A refused action preserves existing claims and records the reason.}
+\axi{2}{\bi{信息}{Information}}\sr{状态 \(x\) 记录权属、现金、优先级、时钟、数据版本和未决争议。智能体按当时可见的历史 \(H_t\) 选择行动，不能预知未来修订。}{State \(x\) records title, cash, priority, time, data vintage and disputes. An agent chooses using the observable history \(H_t\). Future revisions are unknown.}
+\axi{3}{\bi{守恒}{Conservation}}\sr{同一收入只入账一次。转让更换权利人。兑付同步减少现金和未偿义务。偿付不足时记明欠额和救济，禁止把失败标成结清。}{Count each receipt once. Transfer changes the holder. Payment reduces cash and the claim together. Any unpaid amount and remedy remain on record.}
+\axi{4}{\bi{可复核}{Review}}\sr{预先固定条款版本、取数时点、替代数据源和复核程序。每次执行留下输入、规则、决定与责任主体。更正以新记录关联原决定。}{Fix terms, observation time, fallback source and review procedure in advance. Each decision preserves its inputs, rule and accountable party. Corrections link to the original record.}
+\focus{a_t=\pi_t(H_t)\in\mathcal A_t(x),\qquad T^{\pi}_t(x)=(x',\,p_t,\,e_t).}
+\sr{其中 \(\pi\) 是可委托的选择律，\(p_t\) 是实际支付，\(e_t\) 是证据。最小智能指在权限内依据信息作选择的能力。债权人的给付公式在发行时锁定。}
+{Here \(\pi\) is the delegated decision rule, \(p_t\) the payment and \(e_t\) the evidence. Minimal intelligence means choosing within authority as information arrives. Bondholders’ payoff rules lock at issue.}
+\sub{\bi{谁能改变规则}{Who may change the rule?}}
+\sr{以下以美国为制度参照，提出一项需要立法审议的设计。\mref{5} 立法机关决定举债、拨款、最高风险敞口与授权期限。财政部门在授权内发债、征收和履约。独立货币当局在法定目标内决定政策立场。}
+{We use U.S. institutions as a reference for a proposed statutory design.\mref{5} The legislature sets borrowing authority, appropriations, exposure limits and sunset dates. Treasury issues and pays within that authority. The independent monetary authority sets policy within its mandate.}
+\sr{法院在有管辖权的争议中审查越权、数据证据与救济。执行方只冻结有争议且依法可暂停的部分，继续履行其余义务。}
+{Courts hear justiciable disputes over authority, evidence and remedies. The administrator suspends only contested items it may lawfully stay and honors the remainder.}
+\fact{授权冲突}{Conflicts}
+\sr{代理人不得给自己增加权限。规则冲突时，停止有争议的自动执行，通知持有人及法定负责人。救济决定也要注明权限与适用范围。}
+{Agents cannot expand their own authority. On conflicting instructions, halt the contested automation and notify holders and the accountable official. Record the scope and authority of remedies.}
+\fin{\bi{写规则、执行规则、裁判争议，三种权限分属不同主体。智能体继承委托人的限权，也留下可供质证的记录。}{Rulemaking, execution and adjudication belong to separate institutions. Agents inherit their principals’ limits and leave a record open to challenge.}}
+\input{valuation}
+\parthead{IV}{\bi{国债怎样在逆境中少付息}{How much relief can a bond provide?}}{\bi{跨期偿付算子}{THE SOVEREIGN PAYMENT OPERATOR}}
+\sr{限于自愿认购的新券。财政部门在发行前确定到期日、本金 \(F>0\)、基准利息 \(c\ge0\)，以及由独立发布的实际收入指数判定的弱、强两种状态 \(L,H\)。公开基期、阈值、发布版本和缺报处置。旧券照约履行。\mref{8}}
+{Consider a voluntary new issue. The Treasury fixes maturity, principal \(F>0\), reference interest \(c\ge0\), and weak and strong states \(L,H\) defined by an independently published real income index. It discloses the base, threshold, data vintage and fallback. Existing debt retains its terms.\mref{8}}
+\sub{\bi{在发行时买下逆境中的缓冲}{Buying protection at issue}}
+\sr{设 \(B=F+c\)。一期间国债在弱状态减息 \(u\)，强状态加息 \(v\)。发行时约定强状态额外利息的合同上限 \(\bar v\ge0\)。弱状态少付的部分按条款终止，不滚入下一期。令 \(A_s\) 为保留必要支出和既有义务后，该券到期可依法使用的资金下界。}
+{Put \(B=F+c\). The one-period bond cuts interest by \(u\) in the weak state and adds \(v\) in the strong state. The contract fixes \(\bar v\ge0\) at issue as the cap on extra interest in the strong state. Forgone interest expires without arrears. Let \(A_s\) be a lower bound on funds lawfully available at maturity after essential spending and prior obligations.}
+\[
+ b_L=B-u,\qquad b_H=B+v,\qquad
+ 0\le u\le c,\quad 0\le v\le\bar v,\quad b_s\le A_s .
+\]
+\sr{取正状态价格 \(q_L,q_H\)，另计未含在报价内的新增发行费用 \(\ell\ge0\)。以确定支付 \(B\) 的理论现值 \(P_0=(q_L+q_H)B\) 为筹资目标。它只作比较基准。实际拍卖需验证投资者报价。\mref{9}}
+{Take positive state prices \(q_L,q_H\) and additional issuance costs \(\ell\ge0\) outside those prices. Set the funding target to the value of a certain payment \(P_0=(q_L+q_H)B\). This is a benchmark. An auction must establish actual investor demand.\mref{9}}
+\focus{q_Lb_L+q_Hb_H-\ell=P_0\quad\Longleftrightarrow\quad
+ v=\frac{q_Lu+\ell}{q_H}.}
+\theo{3}{\bi{同额融资的可行区间}{The feasible interval at equal proceeds}}
+\sr{除法定发行审查外，满足筹资目标且两种状态均能偿付的所有减息额恰为}
+{Subject separately to legal authorization, all reductions that fund the same amount and permit payment in both states form the interval}
+\focus{u_-\le u\le u_+,\qquad u_-=(B-A_L)_+,\qquad
+ u_+=\min\left\{c,\frac{q_H\min\{\bar v,A_H-B\}-\ell}{q_L}\right\}.}
+\pf\bi{弱状态要求 \(u\ge B-A_L\)。强状态要求 \(v\le\min\{\bar v,A_H-B\}\)。代入同额融资式，并与 \(0\le u\le c\) 取交集。反向代入即可验证所有约束。}{The weak state requires \(u\ge B-A_L\). The strong state requires \(v\le\min\{\bar v,A_H-B\}\). Substitute the funding identity and intersect with \(0\le u\le c\). Substitution back verifies every constraint.}\qend
+\fact{一张本金为 100 的债券}{A bond with principal of 100}
+\sr{取 \(F=100,\ c=4,\ \ell=0,\ q_L/q_H=1.5\)。若 \(A_L=102,\ A_H=108,\ \bar v=6\)，可行区间为 \([2,8/3]\)。选 \(u=2\)，则 \(v=3\)。两态分别支付 102、107。}
+{Take \(F=100,\ c=4,\ \ell=0,\ q_L/q_H=1.5\). With \(A_L=102,\ A_H=108,\ \bar v=6\), the interval is \([2,8/3]\). Choosing \(u=2\) gives \(v=3\). Payments are 102 and 107.}
+\sr{若 \(u_->u_+\)，则停止发行。否则 \(u_-\) 使强状态给付最小。须另测指标与国库现金错位的风险。}{An empty interval blocks issue. Otherwise \(u_-\) minimizes strong-state service. Stress-test any divergence between the index and cash.}
+\fin{\bi{弱状态的一单位减息，需要强状态额外承诺 \(q_L/q_H\) 单位。投资者越珍视逆境中的现金，这份保险就越贵。}{Each additional unit of relief costs \(q_L/q_H\) units of strong-state service. Protection costs more when investors prize cash in bad times.}}
+\parthead{V}{\bi{股票怎样分配知识产权收益}{How equity shares the return on IP}}{\bi{分配与治理算子}{DISTRIBUTION AND GOVERNANCE}}
+\sr{一份股票同时涉及分红、选举、转让、稀释和清算。以特拉华公司法为制度参照，以下提出写入章程的参与型股份。股份持有人享有公司权利，知识产权仍归原权利人。任何许可都须另行取得。\mref{10,11}}
+{A share governs dividends, votes, transfer, dilution and liquidation. With Delaware law as a reference, we propose a participating class in the charter. Owning shares gives corporate rights. IP stays with its owner, and using it requires a separate license.\mref{10,11}}
+\sub{\bi{每笔现金只分一次}{Distribute each receipt once}}
+\sr{公司先履行优先义务、支付成本与税款，并保留所需资金。令 \(R\ge0\) 为董事会依法宣派、可供两类股份分配的现金。\(J\ge0\) 为在约定期限内到账、经核验并扣除退款和直接成本的合格许可收入。以预先冻结的基准剔除旧业务。}
+{After senior claims, costs, taxes and reserves, let \(R\ge0\) be cash the board lawfully declares for the two classes. Let \(J\ge0\) be eligible license receipts collected within the agreed window, verified net of refunds and direct costs. A baseline fixed in advance excludes legacy business.}
+\sr{创作者类别在普通分配中占 \(w\in[0,1)\)。章程约定，先从 \(Z=\min\{J,R\}\) 中提取比例 \(\beta\in[0,1]\) 给创作者，再按普通比例分余款。}
+{The creator class has ordinary participation \(w\in[0,1)\). Allocate a fraction \(\beta\in[0,1]\) of \(Z=\min\{J,R\}\) to creators first, then split what remains in ordinary proportions.}
+\focus{C=wR+(1-w)\beta Z,\qquad O=(1-w)(R-\beta Z),\qquad C+O=R.}
+\sr{由 \(0\le\beta Z\le R\)，两类分配都非负。\(R=0\) 时无给付。期限届满后 \(\beta\) 归零。清算按约定顺位分剩余，未宣派的参与额不累积为债。}
+{Since \(0\le\beta Z\le R\), both payments are nonnegative. Nothing is due when \(R=0\). At expiry \(\beta\) falls to zero. Liquidation follows the charter’s order. Undeclared participation creates no arrears.}
+\fact{控制权}{Control rights}
+\sr{章程分别规定投票权和经济权。变更收入定义、关联方许可或稀释参与权须独立审查并由受影响类别按约表决。股权转让以登记日为准。智能体核验，董事会承担决策责任。}
+{The charter specifies votes separately. Changes to qualifying receipts, related-party licenses and dilution require independent review and the agreed class vote. The record date fixes entitlement. Agents verify and directors remain accountable.}
+\theo{4}{\bi{登记与确权何时可交换}{When updating and fixing a claim commute}}
+\sr{在状态 \((x,y)\) 上，\(A(x,y)=(a(x),y)\) 更新事实，\(K(x,y)=(x,f(x))\) 锁定给付。若两种次序均获授权，则两者交换当且仅当 \(f(a(x))=f(x)\)。}
+{On \((x,y)\), let \(A(x,y)=(a(x),y)\) update facts and \(K(x,y)=(x,f(x))\) fix the payout. Where both orders are permitted they commute exactly when \(f(a(x))=f(x)\).}
+\pf\bi{两种复合的第一坐标相同，第二坐标分别为 \(f(a(x))\) 与 \(f(x)\)。当 \(R\) 固定、\(J\) 增加 \(\delta\ge0\) 时，创作者所得之差恰为}{Both compositions give the same first coordinate. The second is \(f(a(x))\) or \(f(x)\). When \(R\) stays fixed and \(J\) rises by \(\delta\ge0\), the difference for creators is}
+\[ (1-w)\beta\,[\min\{J+\delta,R\}-\min\{J,R\}]=(1-w)\beta\min\{\delta,(R-J)_+\}. \]
+\fact{谁承担次序风险}{Who bears timing risk?}
+\sr{若 \(J<R\)，且 \(\beta,\delta>0\)，先核验再锁定会增加创作者所得，其余股东等额减少。须在发行前写明登记顺序、异议期与更正办法，禁止执行者为改变分配而任选顺序。}
+{If \(J<R\) and \(\beta,\delta>0\), verifying first raises the creator payout and reduces the other payout equally. Fix event priority, objections and corrections before issue. The executor may not select the order to favor one class.}
+\fin{\bi{可分配 100，普通份额 20\%，参与比例 25\%。若在确权前将合格回款从 20 核增至 60，创作者所得从 24 升至 32，其余股东从 76 降至 68。}{With 100 to share, a 20\% ordinary stake and 25\% participation, verifying 60 instead of 20 before the cutoff raises the creator’s payout from 24 to 32. Other holders receive 68 instead of 76.}}
+\parthead{VI}{\bi{多分多少，才有人愿意创造}{What makes creation worth the effort?}}{\bi{激励相容与股东同意}{INCENTIVES AND CONSENT}}
+\sr{分配公式本身只能移动收入。新增产出还需要创作者作出原来不会作出的投入，同时让原股东愿意批准这项改变。控制权和现金流权可以分开约定。\mref{12}}
+{A distribution formula reallocates income. To expand output, it must induce effort that would otherwise be absent, on terms existing shareholders will approve. Control and cash-flow rights can be specified separately.\mref{12}}
+\sub{\bi{同一笔收入，两项选择}{Two decisions over one cash flow}}
+\sr{设创作者可选择普通投入 \(e=0\) 或追加投入 \(e=1\)，追加成本的现值为 \(k>0\)，由创作者承担。双方按相同的线性价格估值。固定分红政策，记两种投入下 \(R,Z\) 的现值分别为 \(V_e,Z_e\)。}
+{A creator can supply ordinary effort \(e=0\) or additional effort \(e=1\) at a personal present cost \(k>0\). Both sides use the same linear valuation. Hold dividend policy fixed. Write \(V_e,Z_e\) for the present values of \(R,Z\) under each effort level.}
+\[
+ \Delta V=V_1-V_0>0,\quad \Delta Z=Z_1-Z_0>0,\quad
+ 0\le Z_e\le V_e,\quad k>w\Delta V.
+\]
+\sr{最后一个条件保证原股份不足以激励追加投入。假设没有额外议价付款，平手时接受并投入。创作者比较同一新约下的两种投入，其他股东比较签约后的高投入和签约前的低投入。}
+{The last condition ensures ordinary equity alone does not induce effort. Assume no side payments and break ties in favor of adoption and effort. The creator compares both actions under the new terms. Other holders compare high effort after adoption with low effort before adoption.}
+\theo{5}{\bi{可获双方同意的参与比例}{The mutually acceptable share}}
+\sr{激励成立且其他股东的价值不降，当且仅当}
+{Additional effort is optimal and other holders lose no value exactly when}
+\focus{\underbrace{\frac{k-w\Delta V}{(1-w)\Delta Z}}_{\beta_-}
+ \ \le\ \beta\ \le\
+ \underbrace{\min\{1,\Delta V/Z_1\}}_{\beta_+}.}
+\pf\bi{创作者的净增益为 \(w\Delta V+(1-w)\beta\Delta Z-k\)，非负即得下界。其余股东增益为 \((1-w)(\Delta V-\beta Z_1)\)，非负即得上界。创作者在新约下即使不追加投入也不比原来差。}{The creator gains \(w\Delta V+(1-w)\beta\Delta Z-k\) by adding effort. Nonnegativity gives the lower bound. Other holders gain \((1-w)(\Delta V-\beta Z_1)\), giving the upper bound. Even with ordinary effort the creator weakly prefers the new terms.}\qend
+\sub{\bi{为什么旧收入要剔除}{Why legacy income matters}}
+\sr{若扩大合格范围，使两种投入下 \(Z_e\) 同增 \(a>0\)，且仍满足 \(Z_e+a\le V_e\)，则激励下界不变，而上界降至或保持在 \(\min\{1,\Delta V/(Z_1+a)\}\)。企业可能因此失去原本可行的协议。}
+{Add the same legacy value \(a>0\) to both \(Z_e\), keeping \(Z_e+a\le V_e\). The incentive floor stays fixed. The ceiling becomes \(\min\{1,\Delta V/(Z_1+a)\}\), weakly lower. Previously feasible terms can disappear.}
+\sr{例如 \(V_0=80,\ V_1=100,\ Z_0=0,\ Z_1=40,\ k=12,\ w=20\%\)。下界为 \((12-4)/32=25\%\)，上界为 \(20/40=50\%\)。}
+{Take \(V_0=80,\ V_1=100,\ Z_0=0,\ Z_1=40,\ k=12,\ w=20\%\). The floor is \((12-4)/32=25\%\) and the ceiling is \(20/40=50\%\).}
+\sr{若各方风险承受力不同，双方须各用自己的估值重算两条约束。分红裁量权也可能改变激励下界。}
+{With different risk preferences, each party must reprice its own constraint. Discretion over payouts can also change the incentive floor.}
+\fin{\bi{分得更多和创造更多是两项独立检验。把旧收入改名为创新收入，会占用股东愿意让出的份额，却不增加努力的边际回报。}{Counting old revenue as innovation uses up what owners will concede without increasing the marginal reward for effort.}}
+\parthead{VII}{\bi{企业新增收入何时能支持国债}{When can growth support public debt?}}{\bi{联合可行性}{JOINT FEASIBILITY}}
+\sr{股权可以改变创造收入的动力。国家能用于偿付的增量，仅限于在到期前依法归入公共预算、扣除成本且可拨付的部分。企业市值、许可合同总额和预计税收都不能直接填入国库现金余额。}
+{Equity can change the incentive to generate income. Public debt service benefits only from the portion that reaches the budget in time and is lawfully available after costs. Market capitalization, gross licenses and forecast taxes cannot be entered as Treasury cash.}
+\sub{\bi{跨越公私边界的现金}{Cash crossing the public boundary}}
+\sr{在状态 \(s\) 中，令 \(A_s^0\) 为原有可用资金下界，\(X_s\) 为追加投入产生的净新增应税收入，\(\tau_s\) 为适用税率，\(\lambda_s\in[0,1]\) 为到期可收可用比例，\(K_s\) 为新增公共成本。为保守计，取收入与比例的可信下界、成本的上界。}
+{In state \(s\), let \(A_s^0\) be baseline fiscal capacity, \(X_s\) incremental taxable income net of displaced activity, \(\tau_s\) the applicable tax rate, \(\lambda_s\in[0,1]\) the share collectible and usable by maturity, and \(K_s\) incremental public cost. Use defensible floors for nonnegative inflows and ceilings for costs.}
+\[ A_s=A_s^0+\lambda_s\tau_s X_s-K_s,\qquad s\in\{L,H\}. \]
+\sr{企业端的 \(R\) 已扣税。未证实的正增量按零处理，潜在税基损失单独从 \(A_s^0\) 扣除。实际支付仍以实收为准。设 \(\mathsf{OK}\) 表示发行权限、法定债限、拨款和公司程序均通过。}
+{Corporate \(R\) is after tax. Give uncertain upside zero credit and deduct possible losses from \(A_s^0\). Actual payment requires collections. Write \(\mathsf{OK}\) for approval of issuance, the legal cap test, appropriations and corporate procedures.}
+\theo{6}{\bi{两张票面的共同边界}{A common boundary for both securities}}
+\sr{在定理 3、5 的假设下，若诱发追加投入后 \(X_s\) 不再随 \(\beta\) 改变，且发行条款不反向改变企业收益与状态价格，存在同时满足两方激励和两态偿付的设计，当且仅当}
+{Under Theorems 3 and 5, assume \(X_s\) is fixed once effort is induced and debt terms leave corporate returns and state prices unchanged. Both contracts can meet their tests together if and only if}
+\focus{\mathsf{OK},\qquad \beta_-\le\beta_+,\qquad A_L\ge F,\qquad
+ \underbrace{q_H\min\{\bar v,A_H-B\}-q_L(B-A_L)_+-\ell}_{\Phi}\ \ge0 .}
+\pf\bi{定理 5 先给出可实施的 \(\beta\)。定理 3 中 \(u_-\le c\) 等价于 \(A_L\ge F\)，其余不等式合并为 \(\Phi\ge0\)。反过来取 \(\beta=\beta_-\)、\(u=u_-\)，按同额融资式求 \(v\)，即可构造合同。}{Theorem 5 supplies \(\beta\). In Theorem 3, \(u_-\le c\) means \(A_L\ge F\). The remaining inequality is \(\Phi\ge0\). Conversely, choose \(\beta=\beta_-\), \(u=u_-\) and compute \(v\) from the funding identity.}\qend
+\fact{一笔收入何时最有用}{The value of an earlier receipt}
+\sr{若变动前后均有 \(A_L<B\) 且 \(A_H-B<\bar v\)，则 \(\Delta\Phi=q_L\Delta A_L+q_H\Delta A_H\)。弱状态资金一旦达到 \(B\)，再增加便不再扩大这一余量。}
+{While \(A_L<B\) and \(A_H-B<\bar v\) throughout the change, \(\Delta\Phi=q_L\Delta A_L+q_H\Delta A_H\). Once \(A_L\) reaches \(B\), further weak-state cash adds nothing to this margin.}
+\fact{法定上限另算}{A separate legal ledger}
+\sr{记法定债务上限为 \(D_{\max}\)。若本金全额计入，发行日要求 \(D_{\rm counted}+F\le D_{\max}\)。实际须按适用法律处理折价、担保与其他义务。\mref{2} 逐期重算定理 1。若价格受发行规模影响，须用同一组市场出清价格重新检验两张票面。}
+{Let \(D_{\max}\) be the statutory debt ceiling. Counting principal in full requires \(D_{\rm counted}+F\le D_{\max}\). Apply the governing treatment of discounts, guarantees and other obligations.\mref{2} Retest Theorem 1 at every date. If issuance moves prices, both contracts must pass at the same clearing prices.}
+\fin{\bi{新增应税收入 100，税率 20\%，到期可用一半，成本 2，净增 \(10-2=8\)。若弱状态原有 94，可用额刚好增至定理 3 所需的 102。}{With taxable income up 100, a 20\% tax rate, half available by maturity and costs of 2, capacity rises by 8. A weak-state base of 94 reaches the 102 in Theorem 3.}}
+\input{invariant}
+\parthead{IX}{\bi{智能体何时可以忽略先后}{When agents can ignore order}}{\bi{非交换的代价}{THE COST OF NONCOMMUTATIVITY}}
+\sr{拟议中的清算系统分两步运行。各机构先交换可撤回的资金需求估计，再把一致的结果提交给有权执行的机构。估计可以反复修正。最终支付、除权和法院已生效的处置不能靠数值迭代撤销。}
+{In the proposed clearing system institutions first exchange provisional funding estimates. They submit a consistent result to the authorized executor. Estimates can be revised. Iteration cannot undo final payments, a transfer of entitlement or a binding court order.}
+\sub{\bi{局部更新与共同结果}{Local updates and a common outcome}}
+\sr{固定同一批数据、权限和抵押品。设 \(c_i\) 为定理 7 的可动用上界，未获授权者取零，\(x\in\prod_i[0,c_i]\) 是各方的暂定需求。\(d_i^0\) 为外部净需求，\(W_{ij}\) 描述他方估计变化对本方需求的影响。定义}
+{Freeze data, mandates and collateral. Let \(c_i\) be the fixed draw cap from Theorem 7 (zero if ineligible) and \(x\in\prod_i[0,c_i]\) the provisional estimates. Write \(d_i^0\) for outside net demand and \(W_{ij}\) for sensitivity to another estimate. Define}
+\[
+ T_i(x)=\min\big\{c_i,\max\{0,d_i^0+\textstyle\sum_j W_{ij}x_j\}\big\},\qquad
+ \rho=\max_i\sum_j|W_{ij}|.
+\]
+\sr{更新算子 \(U_i\) 只把第 \(i\) 个分量替换为 \(T_i(x)\)。后一个智能体能读到前一个的更新，故一般有 \(U_iU_j\ne U_jU_i\)。每轮按任意顺序至少更新所有分量一次，每次读取最新值。}
+{Operator \(U_i\) replaces just coordinate \(i\) by \(T_i(x)\). Later agents can see earlier revisions, so generally \(U_iU_j\ne U_jU_i\). Each finite sweep updates every coordinate at least once, in any order, always reading the latest values.}
+\theo{8}{\bi{单步非交换，极限与次序无关}{Different orders, one limit}}
+\sr{若 \(\rho<1\)，同时更新映射 \(T\) 有唯一不动点 \(x^*\)。从同一起点出发，任意两种逐轮次序 \(\sigma,\tau\) 经过 \(n\) 轮后满足}
+{If \(\rho<1\), the simultaneous map \(T\) has a unique fixed point \(x^*\). From a common initial estimate, any two sequences of sweeps \(\sigma,\tau\) satisfy}
+\focus{\|x^{(n)}_\sigma-x^{(n)}_\tau\|_\infty
+ \le 2\rho^n\|x^{(0)}-x^*\|_\infty .}
+\pf\bi{截断到区间不扩大距离，故 \(T\) 在闭盒上为压缩映射，有唯一不动点。若轮初最大误差为 \(E\)，一次更新使该分量误差至多为 \(\rho E\)，其余分量误差不增。全体更新一遍后最大误差至多为 \(\rho E\)。逐轮归纳，再用三角不等式。}
+{Clipping is nonexpansive. Thus \(T\) contracts on the closed box and has a unique fixed point. If the initial error in one sweep is \(E\), each updated coordinate has error at most \(\rho E\). Others do not change. Once all have updated, the maximum error is at most \(\rho E\). Iterate and use the triangle inequality.}\qend
+\fact{停止条件}{Stopping rule}
+\sr{由三角不等式得 \(\|x-x^*\|_\infty\le\|x-Tx\|_\infty/(1-\rho)\)。若误差界可能跨过法律阈值，或输入已变，暂缓自动提交并重新核验。}
+{The triangle inequality gives \(\|x-x^*\|_\infty\le\|x-Tx\|_\infty/(1-\rho)\). If this bound straddles a legal threshold or inputs change, withhold automatic submission and recheck.}
+\sub{\bi{一致性与正确性}{Agreement and accuracy}}
+\sr{若数据误差把 \(T\) 变为 \(\widetilde T\)，且 \(\sup_x\|T(x)-\widetilde T(x)\|_\infty\le\varepsilon\)，则对任一受扰不动点 \(\widetilde x\)，有 \(\|\widetilde x-x^*\|_\infty\le\varepsilon/(1-\rho)\)。把 \(T(\widetilde x)\) 加回再减去，应用压缩性即可。反馈越接近临界值，错误放大越严重。}
+{If \(\sup_x\|T(x)-\widetilde T(x)\|_\infty\le\varepsilon\), every perturbed fixed point \(\widetilde x\) satisfies \(\|\widetilde x-x^*\|_\infty\le\varepsilon/(1-\rho)\). Add and subtract \(T(\widetilde x)\) and apply contraction. Shared data errors can be amplified as feedback approaches the threshold.}
+\fin{\bi{若初始最大误差是 1，\(\rho=0.5\)，4 轮后两种次序之差至多为 \(2(0.5)^4=1/8\)。暂估可以分散计算，无须统一次序。最终付款仍须遵守确权规则。}{With initial error 1 and \(\rho=0.5\), two orders differ by at most \(2(0.5)^4=1/8\) after four sweeps. Offices can compute estimates without a common order. Final payments follow the priority rules.}}
+\parthead{X}{\bi{怎样判断社会是否获益}{How to test for a social gain}}{\bi{增长、购买力与检验}{GROWTH, PURCHASING POWER AND EVIDENCE}}
+\sr{新股权可能鼓励许可和投资。国债可能减少衰退期的紧急筹资。两者也会改变风险由谁承担。若债权人在衰退期需要现金，财政缓冲可能把压力传给银行、养老金和储户。评估须覆盖持有人的资产负债表。}
+{New shares may encourage licensing and investment. Bonds may reduce emergency borrowing in a downturn. Both designs reallocate risk. If bondholders need cash in a downturn, fiscal relief may shift pressure to banks, pension funds and savers. Evaluation must include holders’ balance sheets.}
+\sub{\bi{从货币价值回到实际产出}{Real output and purchasing power}}
+\sr{设 \(Y\) 为名义产出，\(Q\) 为实际产出，\(P=Y/Q\) 为产出平减指数。\mref{16} 用上标 \(1,0\) 区分新旧制度，\(\Delta\) 为时间差分，\(\pi=\Delta\log P\)。则}
+{Let \(Y\) be nominal output, \(Q\) real output and \(P=Y/Q\) the output deflator.\mref{16} Superscripts \(1,0\) denote new and existing regimes. Write \(\Delta\) for time differencing and \(\pi=\Delta\log P\). Then}
+\focus{\pi^1-\pi^0=\Delta\log(Y^1/Y^0)-\Delta\log(Q^1/Q^0).}
+\sr{对 \(Y=PQ\) 取对数差分即得。名义增长相同时，只有实际产出优势扩大才会降低当期平减指数通胀。一次性重估无法保证持续增长。汇率与居民消费物价还需另建模型。}
+{Log-differencing \(Y=PQ\) proves the identity. At equal nominal growth, lower deflator inflation requires a widening real output advantage. A one-time revaluation cannot guarantee lasting growth. Exchange rates and consumer prices require additional models.}
+\sub{\bi{三项可以推翻主张的检验}{Tests that could overturn the claims}}
+\fact{国债}{Bonds}
+\sr{先并行模拟拍卖，按币种、期限、优先级和净筹资额匹配普通券。比较弱状态融资缺口、强状态最高支出和持有人损失。若投标使 \(u_+<u_-\)，拒绝该期方案。}
+{Run shadow auctions with conventional debt matched by currency, maturity, seniority and proceeds. Measure weak-state cash needs, peak strong-state outlays and investor losses. Reject the issue if bids imply \(u_+<u_-\).}
+\fact{股票}{Equity}
+\sr{在事先同意的企业中随机分期引入新章程，与等值普通激励比较。跟踪新增许可净回款、实际增加值、原股东收益和关联交易。若只变分配、未增产出，增长主张即失去支持。}
+{Randomize rollout among consenting firms against ordinary incentives of matched value. Track net new collections, real value added, incumbent returns and related-party dealings. Redistribution alone fails the growth test.}
+\fact{智能}{Intelligence}
+\sr{让人工调度、固定规则和 AI 使用相同信息与权限。另设外部智能调度组，分离智能与内嵌方式的效果。扣除计算、审计和纠错成本，记录共同模型同时误判的损失。\mref{17}}
+{Give human, fixed-rule and AI schedulers equal data and authority. Add an external AI arm to isolate embedding. Deduct compute, audit and correction costs. Measure correlated model failures.\mref{17}}
+\sub{\bi{实施与退出}{Adoption and exit}}
+\sr{先用历史数据逐期回放，只用当时已公布的版本。获批后限额试行，保留普通国债和标准化股票作为基准。预先规定争议率、成交折价与共同模型损失的停止线。越线时暂停新发行，既有合同继续履行。}
+{Replay history using only data available at each date. After approval, pilot at capped scale alongside ordinary bonds and shares. Prespecify stop rules for disputes, trading discounts and common model losses. Breaches pause new issues while existing terms remain in force.}
+\fin{\bi{国债能改变谁在何时承担风险，股票能改变谁愿意创造收入。只有新增的实际收益超过全部社会成本，金融体系才真正减少损耗。}
+{Bonds change who bears risk and when. Shares change who has reason to create income. The social test is whether additional real benefits exceed all costs.}}
+\input{references}
+\vfill
+{\color{light}\rule{\linewidth}{.55pt}\par}
+{\sffamily\color{muted}\fontsize{9.4}{12}\selectfont\bi{致谢}{Acknowledgments}\hspace{9pt}{\romantext\itshape Zhengliang Li, Xu Zhang, Shan Yu}\par}

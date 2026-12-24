@@ -1,0 +1,28 @@
+\parthead{VI}{\bi{提前回款能多生产多少？}{Can earlier payment raise output?}}{\bi{可检验的供给假说}{A TESTABLE SUPPLY HYPOTHESIS}}
+\tightpage
+\pbi{一家供应商周一开工前需预付工资 10,000 刀，手里只有 2,000 刀。合同允许验收款 8,000 刀周一或周三到账。若先核验、后封账，工人周一可以开工。反过来就要等两天。}
+{A supplier has 2,000 and needs 10,000 for payroll before work can start. Its contract allows an 8,000 receipt on Monday or Wednesday. Verify before closing the books and work can start on Monday. Reverse the order and the supplier waits two days.}
+\pbi{假设不能垫款，材料、工人和订单齐备，且本月无法补产。每天生产 120 件，每件按不变价格计增加值 5 刀。两天最多挽回 240 件，增加值 1,200 刀。若协调耗费 200 刀等值资源，净增 1,000 刀。若可全部补产，净效应反而是 \(-200\) 刀。}
+{Assume no bridge credit, all other inputs and orders in place, and no catch-up this month. At 120 units per day and 5 of real value added per unit, two days recover up to 240 units worth 1,200. Coordination costs 200 in real resources, leaving 1,000. Full catch-up would instead leave a net loss of 200.}
+\sub{\bi{哪一部分可以归给信息？}{How much can information explain?}}
+\pbi{若每次都是先核验更好，固定规则就够了。要把增产归给新信息，必须有些时候另一种次序更好，并且在承诺前能分辨两种情形。}
+{If early verification always wins, a fixed rule suffices. Information can add value only when the better order varies and the signal helps distinguish the cases before commitment.}
+\pbi{令生产单元 \(i\) 在 \(t\) 期有确定的潜在实际增加值 \(K_{it}\ge0\)。资金在 \(\tau_{it}\) 到位，到期日为 \(d_{it}\)。对不能补产的工序，按期到位能实现比例 \(u_{it}\in[0,1]\)，否则为零。以该比例作检验，比较同一初态下两种获准次序。}
+{Unit \(i\) has fixed potential real value added \(K_{it}\ge0\) in period \(t\). For work that cannot be made up, funding at \(\tau_{it}\) by deadline \(d_{it}\) unlocks a fraction \(u_{it}\in[0,1]\). Late funding unlocks zero. Compare both authorized orders from the same initial state.}
+\[
+ f_{it}=u_{it}\ind\{\tau_{it}\le d_{it}\},\qquad
+ D_{it}=([U_{it},V_{it}]f_{it})(\xi).
+\]
+\pin{供给假说}{Supply hypothesis}
+\pbi{固定产能、冲击分布和可选次序。基准按 \(\G_0\) 最优选序。智能体利用 \(\G_1\supseteq\G_0\)，误选损失 \(L_{it}\) 以产能比例计。假设选择以实际产出为目标，各单元可同时执行，增加值可相加且没有遗漏的挤出。\(C_t\) 为未计入各单元的额外实际成本。对预期净实际产出路径，假说给出}
+{Hold capacity, shocks and feasible orders fixed. The baseline optimizes on \(\G_0\). AI observes \(\G_1\supseteq\G_0\) and loses \(L_{it}\) in output shares to mistakes. Assume output is the objective, decisions are jointly feasible, and value added sums without hidden displacement. Let \(C_t\) be extra real costs not already counted. For expected net output paths the hypothesis gives}
+\focus{Y^1_t-Y^0_t=\sum_i K_{it}\Big[\cI_{\G_1}(D_{it})-\cI_{\G_0}(D_{it})-L_{it}\Big]-C_t .}
+\pbi{由定理 3，两边相对于同一最佳固定次序计算，基准项抵消。乘以产能后相加的这一步需要实证检验。}
+{In Theorem 3 both policies share the same fixed-order benchmark, which cancels. Whether capacity-weighted effects add up must be tested.}
+\pin{与固定规则比较}{A separate comparison}
+\pbi{另设两种状态等概率，最优次序相反，选对能挽回 1,200，选错为零。旧信息无法区分，新信号揭示状态，执行时有 10\% 选错。扣去 200 成本后，预期净增为}
+{Now take two equally likely states favoring opposite orders. The right order recovers 1,200 and the wrong order zero. Old information cannot distinguish them. A new signal reveals the state, but execution errs 10\% of the time. Expected net gain is}
+\[
+ 1{,}200\,(0.50-0-0.10)-200=280 .
+\]
+\fin{\bi{检验这条供给假说，要同时看到账时间、开工记录、月底补产和其他工厂的损失。若只是把停工挪到别处，整体增产的解释就站不住。}{Check bank timestamps, shifts, catch-up production and losses at other plants. Simply moving downtime elsewhere defeats the claim of a net output gain.}}

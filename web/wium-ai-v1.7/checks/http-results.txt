@@ -1,0 +1,62 @@
+Local HTTP verification, v1.7. Results do not indicate a production deployment.
+PASS reviewed collection, verification archive and resource cache keys
+PASS English default, 22 sections, 22 takeaways, 16 questions + receipt, local links and 6 current files
+PASS SHA256 for all 20 public files
+MATCH / 9dd82bd931d0
+MATCH ?lang=zh 9dd82bd931d0
+MATCH ?lang=en 9dd82bd931d0
+MATCH index.html 9dd82bd931d0
+MATCH version.txt 380317664eb5
+MATCH app.v1.7.js f31309ef82ca
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pdf 8fac835ffb9c
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pptx eeef5df5e991
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pdf c0000ddcd64f
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pptx 1bcf2eb042e6
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-EN.pdf b2df981a12a4
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-ZH.pdf b1570a114ce0
+MATCH downloads/AI-Money-ZH-v1.4.pdf 649bafc4a513
+MATCH downloads/AI-Money-v1.4.pdf 11ba0fd5f0be
+MATCH downloads/AI-Money-v1.7.zip 78d1c16da3e9
+MATCH downloads/OrderTest.lean 88c01fab4070
+MATCH downloads/Settlement.lean 0018b032c06f
+MATCH downloads/Wium-Checks-v1.7.zip f5588f32fab5
+MATCH downloads/Wium-Research-v1.4.zip 191767b1a861
+MATCH downloads/Wium-arXiv-v1.4.zip 8bd1ef5f1adc
+MATCH language.v1.7.js 13820d436604
+MATCH media/mark.svg 97e75bc56609
+MATCH style.v1.7.css 5fce609ae0a7
+MATCH app.v1.7.js?rev=f31309ef82ca f31309ef82ca
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pdf?rev=8fac835ffb9c 8fac835ffb9c
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pptx?rev=eeef5df5e991 eeef5df5e991
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pdf?rev=c0000ddcd64f c0000ddcd64f
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pptx?rev=1bcf2eb042e6 1bcf2eb042e6
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-EN.pdf?rev=b2df981a12a4 b2df981a12a4
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-ZH.pdf?rev=b1570a114ce0 b1570a114ce0
+MATCH downloads/AI-Money-ZH-v1.4.pdf?rev=649bafc4a513 649bafc4a513
+MATCH downloads/AI-Money-v1.4.pdf?rev=11ba0fd5f0be 11ba0fd5f0be
+MATCH downloads/AI-Money-v1.7.zip?rev=78d1c16da3e9 78d1c16da3e9
+MATCH downloads/OrderTest.lean?rev=88c01fab4070 88c01fab4070
+MATCH downloads/Settlement.lean?rev=0018b032c06f 0018b032c06f
+MATCH downloads/Wium-Checks-v1.7.zip?rev=f5588f32fab5 f5588f32fab5
+MATCH downloads/Wium-Research-v1.4.zip?rev=191767b1a861 191767b1a861
+MATCH downloads/Wium-arXiv-v1.4.zip?rev=8bd1ef5f1adc 8bd1ef5f1adc
+MATCH language.v1.7.js?rev=13820d436604 13820d436604
+MATCH media/mark.svg?rev=97e75bc56609 97e75bc56609
+MATCH style.v1.7.css?rev=5fce609ae0a7 5fce609ae0a7
+PASS wium.ai v1.7 full release verified
+
+Quick check on the same local copy
+PASS reviewed collection, verification archive and resource cache keys
+PASS English default, 22 sections, 22 takeaways, 16 questions + receipt, local links and 6 current files
+PASS SHA256 for all 20 public files
+MATCH / 9dd82bd931d0
+MATCH ?lang=zh 9dd82bd931d0
+MATCH ?lang=en 9dd82bd931d0
+MATCH index.html 9dd82bd931d0
+MATCH version.txt 380317664eb5
+MATCH style.v1.7.css?rev=5fce609ae0a7 5fce609ae0a7
+MATCH language.v1.7.js?rev=13820d436604 13820d436604
+MATCH app.v1.7.js?rev=f31309ef82ca f31309ef82ca
+PASS v1.7 homepage, both languages, version marker and front-end assets
+
+PASS negative control. A previously served homepage correctly failed the version check.

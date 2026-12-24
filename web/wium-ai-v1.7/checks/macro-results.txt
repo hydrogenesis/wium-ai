@@ -1,0 +1,12 @@
+Z3 4.13.3
+UNSAT Identity 9 real log growth and deflator differences (no counterexample)
+UNSAT Identity 9 two targets iff delta reaches the larger threshold (no counterexample)
+UNSAT Identity 9 level form including equality (no counterexample)
+UNSAT Identity 9 direct real production and nominal spending in levels (no counterexample)
+UNSAT Corollary 10 zero periods (no counterexample)
+UNSAT Corollary 10 telescoping step (no counterexample)
+UNSAT Corollary 10 capacity upper bound (no counterexample)
+UNSAT Corollary 10 output ratio in levels (no counterexample)
+UNSAT Corollary 10 persistent positive premium induction step (no counterexample)
+UNSAT Corollary 10 long-horizon contradiction (no counterexample)
+PASS. Accounting only. Positive levels, the log laws and the Archimedean property are assumed.

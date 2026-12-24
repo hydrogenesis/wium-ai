@@ -1,0 +1,35 @@
+\parthead{VII}{\bi{增长、通胀与可证伪性}{Growth, inflation and empirical tests}}{\bi{核算与检验}{ACCOUNTING AND EVIDENCE}}
+\tightpage
+\pbi{同一期的两个假设情景，产出分别为 100,000 和 101,000。若名义支出相同，后者平减指数低 \(1-1/1.01\approx0.99\%\)。判断通胀率是否也降低，还要知道上期的差距。供给冲击可能使稳物价与保增长发生冲突。\mref{8}}
+{Suppose real output is 101,000 instead of 100,000. Equal nominal spending puts the deflator \(1-1/1.01\approx0.99\%\) below baseline. The inflation rate also depends on last period’s gap. Supply shocks can put price stability and growth in tension.\mref{8}}
+\sub{\bi{核算恒等式 9\quad 增长和通胀的双重门槛}{Accounting identity 9\quad Two targets}}
+\bi{对任意正的实际产出与名义支出路径 \(Y_t^r,N_t^r\)，\(r=0,1\)，取 \(P_t^r=N_t^r/Y_t^r\)，平减指数基准归一为 1。\mref{5} 令 \(\Delta\) 表示时间差分，以下取自然对数。}
+{For any positive real output and nominal spending paths \(Y_t^r,N_t^r\), \(r=0,1\), set the deflator \(P_t^r=N_t^r/Y_t^r\) on a unit base.\mref{5} Use natural logs and time differences \(\Delta\).}
+\[
+ g_t^r=\Delta\log Y_t^r,\quad \pi_t^r=\Delta\log P_t^r,\quad
+ b_t=\log(Y_t^1/Y_t^0),\quad \eta_t=\Delta\log(N_t^1/N_t^0).
+\]
+\bi{由 \(N=PY\) 直接得 \(g_t^1-g_t^0=\Delta b_t\)，\(\pi_t^1-\pi_t^0=\eta_t-\Delta b_t\)。给定增长下限 \(g_*\) 和通胀上限 \(\pi_*\)，令}
+{Since \(N=PY\), \(g_t^1-g_t^0=\Delta b_t\) and \(\pi_t^1-\pi_t^0=\eta_t-\Delta b_t\). For a growth floor \(g_*\) and inflation ceiling \(\pi_*\), put}
+\[
+ B_t=Y_t^1-Y_t^0,\qquad h_t=\max\{g_*-g_t^0,\ \pi_t^0-\pi_*+\eta_t\}.
+\]
+\focus{(g_t^1\ge g_*,\ \pi_t^1\le\pi_*)\ \Longleftrightarrow\
+ \Delta b_t\ge h_t\ \Longleftrightarrow\ B_t\ge Y_t^0(e^{b_{t-1}+h_t}-1).}
+\pbi{后一式由 \(b_t=\log(1+B_t/Y_t^0)\) 得到。若上期产出相同、名义支出增速相同，基准对数增长低于目标 0.4 个百分点，通胀高出 0.7 个百分点，则需净增 \(100{,}000(e^{0.007}-1)\approx702.46\)。}
+{The last step uses \(b_t=\log(1+B_t/Y_t^0)\). With equal prior output and equal nominal growth, a log growth shortfall of 0.4 percentage points and inflation excess of 0.7 points require a gain of \(100{,}000(e^{0.007}-1)\approx702.46\).}
+{\color{pine}\bfseries\pbi{该条件本身不构成对增长或通胀的预测。}{This condition alone makes no prediction about growth or inflation.}}
+\sub{\bi{推论 10\quad 闲置产能给增长红利设定上限}{Corollary 10\quad A limit to utilization gains}}
+\bi{若两制度产能上限同为 \(\bar Y_t\)，且 \(Y_t^0/\bar Y_t\ge\rho>0\)，将增长差逐期加总，中间项抵消。因 \(Y_T^1\le\bar Y_T\)，有}
+{If both regimes share capacity \(\bar Y_t\) and \(Y_t^0/\bar Y_t\ge\rho>0\), sum the growth differences. Intermediate terms cancel. Since \(Y_T^1\le\bar Y_T\),}
+\[
+ \sum_{t=1}^T(g_t^1-g_t^0)=b_T-b_0\le \log(1/\rho)-b_0 .
+\]
+\pbi{若 \(b_0=0,\rho=0.8\)，累计对数增长优势至多 \(\log(1.25)\approx0.223\)。每期若至少多出同一正数，左端必突破上界。}
+{With \(b_0=0,\rho=0.8\) the cumulative log advantage is at most \(\log(1.25)\approx0.223\). A fixed positive advantage every period would eventually exceed this bound.}
+\sub{\bi{把支付价值和实际增产分开测量}{Measure value and production separately}}
+\bi{随机分配两种固定次序 \(+,-\) 或智能策略 \(J\)，随后独立随机报出使用费 \(c\in[0,M]\)，覆盖全区间。假定参与者接受当且仅当价值 \(V_j\in[0,M]\) 不低于报价，且标签无影响。令 \(a_j(c)=\Pr(V_j\ge c)\)。对接受指示函数积分再取期望得}
+{Randomize participants to fixed orders \(+,-\) or policy \(J\). Independently quote a fee \(c\) over the full interval \([0,M]\). Assume no label effects and acceptance exactly when \(V_j\in[0,M]\) meets the fee. With \(a_j(c)=\Pr(V_j\ge c)\), integrating the indicator and taking expectations gives}
+\focus{\EE V_J-\max_{j\in\{+,-\}}\EE V_j=
+ \int_0^M a_J(c)\,dc-\max_{j\in\{+,-\}}\int_0^M a_j(c)\,dc .}
+\fin{\bi{固定次序要事前选定，所以在积分外取最大值。是否增产，另测实际增加值。}{Choose the fixed order in advance, so maximize outside the integral. Measure real value added separately.}}

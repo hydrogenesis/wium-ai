@@ -1,0 +1,8 @@
+PASS 1-3. Two bills, 100 selector checks, gross 1/3 and net 2/15.
+PASS 4-5. Peaks 10 and 80, headroom 30, additional unused line 70.
+PASS 6. 910 one-resource integer budget and reservation cases.
+PASS 7. Both signs of t, affine pullback example, limiting gain coefficient 1/2.
+PASS 8. All 729 two-question, three-signal sign tables. Minimum alphabets {1: 225, 2: 456, 3: 48}
+PASS supply scenarios. Timing alone 1,000 or -200 with complete catch-up. Separate AI comparison 280.
+PASS identity 9 and corollary 10 examples. See macro.py for symbolic arithmetic checks.
+PASS 256 quote schedules including ties and threshold equality.
