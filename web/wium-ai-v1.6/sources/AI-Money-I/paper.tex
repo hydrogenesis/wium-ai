@@ -1,0 +1,80 @@
+\input{cover}
+\parthead{I}{\bi{清偿的代数}{The algebra of settlement}}{\bi{货币即算子}{MONEY AS AN OPERATOR}}
+\bi{一张 100 刀的账单可以先减 20 再打五折，实付 40。若两张券倒过来用，实付 30。同样的两张券，差了 10。我们用算子记录每次抵扣后还欠多少。}
+{On a bill of 100, subtract 20 and then halve the balance. You owe 40. Reverse the two coupons and you owe 30. The same rights yield a difference of 10. An operator records what each step leaves to pay.}
+\sub{\bi{五条公理}{Five axioms}}
+\axi{1}{\bi{状态}{State}}\bi{状态 \(x\in X\) 记录权属、存量、债务和外部条件。每条指令 \(u\in\Sigma\) 对应确定的 \(T_u:X\to X\)，失败也有明确的结果。}{A state \(x\in X\) records title, stocks, obligations and external conditions. Each instruction \(u\in\Sigma\) has a definite map \(T_u:X\to X\), including an outcome for failure.}
+\axi{2}{\bi{合成}{Composition}}\bi{指令串从左向右执行。空串 \(e\) 是单位元。对任意 \(u,v\in\Sigma^*\)，}{Words execute from left to right. The empty word \(e\) is the identity. For \(u,v\in\Sigma^*\),}
+\[ T_e=\mathrm{id}_X,\qquad T_{uv}=T_v\circ T_u,\qquad U_u f=f\circ T_u,\qquad U_{uv}=U_uU_v . \]
+\axi{3}{\bi{权属}{Title}}\bi{转让只更换唯一持有人，保留条款和选择律。已锁定的权利不能重复承诺，只有持有人可以兑付，兑付即核销。}{Transfer changes the sole holder and preserves the terms and decision rule. A committed right cannot be pledged twice. Only the holder can redeem it, once.}
+\axi{4}{\bi{守恒}{Conservation}}\bi{各类资源分别守恒。令 \(R,I,D,L\) 分别为存量、流入、交付和损耗。每笔清偿都有出资方。}{Account for each resource in its own unit. With stock \(R\), inflow \(I\), delivery \(D\) and loss \(L\), each credit has a funding source and}
+\[ R'=R+I-D-L\ \geq 0 .\]
+\axi{5}{\bi{观察}{Observation}}\bi{预先固定检验集 \(\cF\subseteq\RR^X\)，比较同一起点下的履约、净清偿和剩余权利。纯粹的流水编号不参与比较。}{Fix tests \(\cF\subseteq\RR^X\) of performance, net discharge and surviving rights. Compare identical starting conditions. Serial numbers carry no value by themselves.}
+\sub{\bi{双边理想与货币的同一性}{A two-sided ideal for monetary identity}}
+\bi{若任意前文 \(l\)、后续 \(r\) 和检验 \(f\) 都无法区分两串指令，就视二者为同一货币作用。在自由结合代数 \(\mathcal A=\RR\langle\Sigma\rangle\) 中定义双边理想 \(J\)。}{Two words have the same effect if no prior history \(l\), continuation \(r\) or test \(f\) separates them. In the free associative algebra \(\mathcal A=\RR\langle\Sigma\rangle\), form the two-sided ideal \(J\).}
+\[ u\sim v\ \Longleftrightarrow\ U_{lur}f=U_{lvr}f\quad(\forall l,r\in\Sigma^*,\ f\in\cF),\qquad
+J=\sum_{u\sim v}\mathcal A(u-v)\mathcal A .\]
+\theo{1}{\bi{何时可以忘记次序}{When the order can be forgotten}}
+\bi{令 \(\mathcal M=\Sigma^*/{\sim}\)。在商代数 \(\RR\langle\Sigma\rangle/J\simeq\RR[\mathcal M]\) 中，只记各类指令的次数足以回答全部检验，当且仅当任意两个生成元满足 \(uv-vu\in J\)。}
+{Put \(\mathcal M=\Sigma^*/{\sim}\). In the quotient \(\RR\langle\Sigma\rangle/J\simeq\RR[\mathcal M]\), counts determine all tests if and only if \(uv-vu\in J\) for every pair of generators.}
+
+\pf\bi{前后文可延长，故等价类可相乘。把指令串映到其所属类的基向量，\(J\) 映为零。核中每类系数和为零，逐类减去代表即知核为 \(J\)。同计数的串可由相邻交换互达，反之计数也分不出 \(uv\) 与 \(vu\)。}{Extending contexts makes class multiplication well defined. Mapping words to their class basis vectors kills \(J\). In the kernel, coefficients sum to zero per class. Subtract a representative from every word in each class to recover an element of \(J\). Adjacent swaps connect all words with identical counts. Conversely, counts cannot separate \(uv\) and \(vu\).}\qend
+\fin{\bi{这 10 刀是两种次序的差额。若事先已知哪一种更好，知道更多消息也不会多省钱。下一节衡量的是看过消息再选的价值。}{The 10 measures the difference between two orders. If you already know which is better, more information saves nothing. The next question is what it pays to wait for a signal.}}
+\parthead{II}{\bi{写进货币的选择律}{A decision rule that travels with money}}{\bi{算子即智能}{INTELLIGENCE AS A RULE}}
+\tightpage
+\bi{两条配送线路都要跑。三种路况等概率出现，先跑东线相对先跑西线的平均收益差为 \(3,-1,2\) 刀。固定次序选东线。只有第二种消息让人改道，平均每次多赚 \(1/3\) 刀。}
+{A driver must cover two routes. Under three equally likely traffic signals the mean advantage of going east first is \(+3,-1,+2\). East is the best fixed choice. Only the second signal switches the order, saving 1 once in three trips.}
+\pbi{持有人事先限定目标与权限。智能体在执行前读信号选序。这条随权利转移的选择律，就是这里所说的最小智能。}{The holder fixes the objective and the mandate. An agent reads the signal before acting. The decision rule that travels with the claim is its minimal intelligence.}
+\theo{2}{\bi{一次更新怎样改变选择}{How an update changes the choice}}
+\bi{两个分支 \(U,V\) 均可行。令 \(p(x)\in\{0,1\}\) 指示是否选 \(U\)，\(M_pf=pf\)。若拉回算子 \(W\) 在所有函数上与这两个分支分别交换，则选择算子 \(K\) 满足}
+{Let \(p(x)\in\{0,1\}\) select \(U\) over \(V\), both feasible, and put \(M_pf=pf\). If the pullback \(W\) commutes with both branches on all functions, the choice operator \(K\) satisfies}
+\[
+ K=M_pU+M_{1-p}V,\qquad [W,K]=WK-KW=M_{Wp-p}\,W(U-V).
+\]
+\pf\bi{把 \(WM_p=M_{Wp}W\) 代入展开式，合并同类项。只有更新翻转选择，且新状态下两条分支给出不同结果时，先后才影响检验。}
+{Expand using \(WM_p=M_{Wp}W\). The order matters precisely when the update flips the choice and the branches differ on the test at the updated state.}
+\pbi{若提示仅把选择从东改成西，西线恰好多赚 1 刀，就能省下这 1 刀。}{If an alert only changes the recommendation from east to west and west is worth 1 more, reading it before choosing gains 1.}
+\theo{3}{\bi{信息带来的次序增益}{The value of choosing after a signal}}
+\bi{现比较同一组权利的两种合法次序。随机初态为 \(\xi\)，可积收益为 \(A=(UVf)(\xi)\) 和 \(B=(VUf)(\xi)\)。承诺前的信号 \(S\) 给出信息 \(\G=\sigma(S)\)。}
+{Now compare two feasible orders with integrable payoffs \(A=(UVf)(\xi)\), \(B=(VUf)(\xi)\) at a random initial state \(\xi\). A signal \(S\) reveals \(\G=\sigma(S)\) before commitment.}
+\[ D=A-B=([U,V]f)(\xi),\quad m=\EE[D\mid\G],\qquad m_\pm=\max\{\pm m,0\}. \]
+\bi{记最优信号策略的期望收益为 \(W_\G\)。相对最佳固定次序的增益为}{Let \(W_\G\) be the optimal expected payoff given the signal. The gain is}
+\focus{\cI_\G(D)=W_\G-\max\{\EE A,\EE B\}
+       =\tfrac12\big(\EE|m|-|\EE D|\big)=\min\{\EE m_+,\EE m_-\}.}
+\pf\bi{每个信号下，\(m\geq 0\) 时取 \(UV\)，否则取 \(VU\)。于是 \(W_\G=\EE B+\EE m_+\)。固定次序最优值为 \(\EE B+(\EE D)_+\)。相减并用 \(m=m_+-m_-\) 即得。}
+{Choose \(UV\) when \(m\geq0\) and \(VU\) otherwise. Then \(W_\G=\EE B+\EE m_+\). The best fixed value is \(\EE B+(\EE D)_+\). Subtract and use \(m=m_+-m_-\).}\qend
+\focus{\bi{\text{两边错过的收益}}{\text{Missed gains on the two sides}}\qquad \cI_\G(D)=\min\{(3+2)/3,\,1/3\}=1/3.}
+\pin{误判成本}{Cost of mistakes}\bi{正负条件均值都以正概率出现，增益才严格为正，反之亦然。更多信息保留旧策略，最优期望不降。\mref{1} 设智能体按 \(\G\) 可测的 \(\widehat m\) 的符号选序，\(E\) 为误选严格较差次序的事件。}
+{The gain is positive exactly when both signs occur with positive probability. More information preserves existing policies.\mref{1} Let an agent choose by the sign of a \(\G\)-measurable estimate \(\widehat m\). Let \(E\) denote a strictly inferior choice.}
+
+
+\bi{误判时 \(|m|\le |m-\widehat m|\)。以同一单位计入运行成本 \(c\)，得到}
+{On \(E\), \(|m|\le |m-\widehat m|\). With running cost \(c\) in the same units,}
+\[ L=\EE[|m|\ind_E]\le\EE|m-\widehat m|,\qquad
+ G_{\rm net}=\cI_\G(D)-L-c .\]
+
+\fin{\bi{在这三种路况下，先看消息最多能多赚 \(1/3\) 刀。若误判和执行的平均成本合计为 \(1/5\) 刀，净收益只剩 \(2/15\) 刀。}{With these signals the most an informed choice can add is \(1/3\) per trip. If errors and execution cost \(1/5\) in total, the net gain is \(2/15\).}}
+
+\input{liquidity}
+\parthead{IV}{\bi{可兑付的边界与次序的微分}{Feasibility and the local effect of order}}{\bi{整数格、理想、李群与李代数}{LATTICES, IDEALS AND LIE THEORY}}
+\tightpage\bi{有货 3 件，每件定价 2。预算 8 能买 4 件，预算 7 最多买 3 件。因此，能保证足额兑付的整数预算上限为 7。}
+{A store can deliver 3 items priced at 2 each. A budget of 7 buys at most 3, but 8 buys 4. To guarantee every purchase, cap the integer budget at 7.}
+\sub{\bi{整数格上的发行约束}{Issuance on an integer lattice}}
+\bi{在整数格 \(\Lambda=\ZZ^d\) 的非负部分，以 \(a\) 表示各资源的需求量。设可兑付集 \(F\subsetneq\N_0^d\) 含零，且逐项减量仍可兑付。记 \(z^a=\prod_i z_i^{a_i}\)。}
+{Use the positive cone of the lattice \(\Lambda=\ZZ^d\) for resource demands \(a\). Let the feasible set \(F\subsetneq\N_0^d\) contain zero and be closed under coordinatewise reduction. Write \(z^a=\prod_i z_i^{a_i}\).}
+\[
+ I_F=\langle z^a:a\notin F\rangle\subset\mathbb Q[z_1,\ldots,z_d],\qquad
+ F_b=\{a:a+b\in F\}.
+\]
+\theo{6}{\bi{足额兑付的发行上限}{An issuance ceiling for full redemption}}
+\bi{给定正整数价格向量 \(p\)，若预算内的任意组合都须可兑，最大整数预算 \(M\) 及预留 \(b\in F\) 后的不可兑理想满足}
+{For strictly positive integer prices \(p\), require every bundle within budget to be redeemable. The largest integer budget \(M\) and the obstruction ideal after reserving \(b\in F\) satisfy}
+\focus{ M=\min_{z^a\in I_F}p\cdot a-1,\qquad I_{F_b}=(I_F:z^b). }
+\pf\bi{不可兑集合向上封闭，故 \(z^a\in I_F\) 当且仅当 \(a\notin F\)。首个不可兑组合的成本就是首个失效预算。又 \(z^a z^b\in I_F\) 当且仅当 \(a+b\notin F\)，逐个单项式比较即得理想商。}
+{Infeasibility is upward closed. Thus \(z^a\in I_F\) exactly when \(a\notin F\). The cheapest infeasible bundle gives the first failing budget. Since \(z^az^b\in I_F\) exactly when \(a+b\notin F\), comparison of monomials gives the colon ideal.}\qend
+\pbi{本例 \(I_F=(z^4)\)。预留 1 件后，障碍理想变成 \((z^3)\)。}{Here \(I_F=(z^4)\). Reserving one item leaves two, and the obstruction ideal becomes \((z^3)\).}
+\input{lie}
+\input{sharing}
+\input{supply}
+\input{targets}
+\input{references}

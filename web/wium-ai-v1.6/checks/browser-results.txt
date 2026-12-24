@@ -1,0 +1,7 @@
+PASS 390 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs, six individual, two ZIP and six archive downloads byte-checked
+PASS 1365 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs, six individual, two ZIP and six archive downloads byte-checked
+PASS 320 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 768 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 900 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 1024 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs
+PASS 1440 EN and ZH, 22 sections, receipt + 16 guesses, legibility, controls, state, URLs

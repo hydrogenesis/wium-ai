@@ -1,0 +1,1 @@
+All checks passed: 19530 ordered flows; 131835 products; 6891 balanced swaps; 32270 cash and capacity settings

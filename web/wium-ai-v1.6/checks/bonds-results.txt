@@ -1,0 +1,8 @@
+PASS Diagnosis and T1. Fiscal ratio 18.5%, debt 102 versus limit 101.
+PASS T2. 6561 pointwise refinements. Values unchanged, gap nondecreasing, equality iff group maximizers exist.
+PASS T3. Interval [2,8/3], v=3, payments 102 and 107 at equal proceeds.
+PASS T4. The two classes receive (24,76) or (32,68).
+PASS T5 and T6. Participation interval [25%,50%], weak-state capacity 94+8=102.
+PASS T7. 117 reachable states and 1638 transitions in the fixed instruction book. Delays, retries, competing closures, rejections and repayments covered.
+PASS T7 negative control. An early recipient credit before sender debit can authorize 120 against 100.
+PASS T8. Two update orders, 9 rounds. Round 4 theoretical pairwise bound is 1/8.

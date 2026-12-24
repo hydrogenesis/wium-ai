@@ -1,0 +1,44 @@
+Local HTTP check on a temporary loopback server. No live site access.
+PASS reviewed collection, verification archive and resource cache keys
+PASS English default, 22 sections, 22 takeaways, 16 questions + receipt, local links and 6 current files
+PASS SHA256 for all 19 public files
+MATCH app.js
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pdf
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pptx
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pdf
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pptx
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-EN.pdf
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-ZH.pdf
+MATCH downloads/AI-Money-ZH-v1.4.pdf
+MATCH downloads/AI-Money-v1.4.pdf
+MATCH downloads/AI-Money-v1.6.zip
+MATCH downloads/OrderTest.lean
+MATCH downloads/Settlement.lean
+MATCH downloads/Wium-Checks-v1.6.zip
+MATCH downloads/Wium-Research-v1.4.zip
+MATCH downloads/Wium-arXiv-v1.4.zip
+MATCH index.html
+MATCH language.js
+MATCH media/mark.svg
+MATCH style.css
+MATCH 
+MATCH ?lang=zh
+MATCH ?lang=en
+MATCH app.js?rev=5ede24d251db
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pdf?rev=8fac835ffb9c
+MATCH downloads/AI-Money-II-Bonds-and-Equity-EN.pptx?rev=eeef5df5e991
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pdf?rev=c0000ddcd64f
+MATCH downloads/AI-Money-II-Bonds-and-Equity-ZH.pptx?rev=1bcf2eb042e6
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-EN.pdf?rev=b2df981a12a4
+MATCH downloads/AI-Money-Noncommutative-Monetary-Theory-ZH.pdf?rev=b1570a114ce0
+MATCH downloads/AI-Money-ZH-v1.4.pdf?rev=649bafc4a513
+MATCH downloads/AI-Money-v1.4.pdf?rev=11ba0fd5f0be
+MATCH downloads/AI-Money-v1.6.zip?rev=78d1c16da3e9
+MATCH downloads/OrderTest.lean?rev=88c01fab4070
+MATCH downloads/Settlement.lean?rev=0018b032c06f
+MATCH downloads/Wium-Checks-v1.6.zip?rev=248a078d13ea
+MATCH downloads/Wium-Research-v1.4.zip?rev=191767b1a861
+MATCH downloads/Wium-arXiv-v1.4.zip?rev=8bd1ef5f1adc
+MATCH language.js?rev=13820d436604
+MATCH media/mark.svg?rev=97e75bc56609
+MATCH style.css?rev=d9ec49cc708e

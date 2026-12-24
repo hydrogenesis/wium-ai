@@ -1,0 +1,26 @@
+\parthead{III}{\bi{同一笔收入，为什么会估出两个价？}{Why can two claims overstate value?}}{\bi{权利、时间与估值}{RIGHTS, TIME AND VALUE}}
+\sr{两份合同分享同一笔 100 的收入。按方案 A，两方分得 80 和 20。按方案 B，分得 30 和 70。分别挑最有利的数字得到 \(80+70=150\)，但只能选一个方案。多出的 50 从哪里来？}
+{Two contracts share one receipt of 100. Policy A pays the parties 80 and 20. Policy B pays 30 and 70. Taking each party’s best outcome gives \(80+70=150\). Only one policy can run. Where did the extra 50 come from?}
+\sub{\bi{先固定收入的划分方式}{Fix the reporting units first}}
+\sr{把净现金流划成有限个互不重叠的来源 \(\mathcal P\)，每笔只计一次。令 \(\Pi\) 为非空有限可行策略集。产权、期限与排他许可决定哪些策略可用。\mref{6,7} 以相同的正状态价格 \(q_{ts}\) 折算各期各状态下的净收入 \(r_{jts}(\pi)\)。}
+{Fix a finite partition \(\mathcal P\) of net cash flows. Count each amount once. Title, expiry and exclusive licenses constrain the finite nonempty set \(\Pi\) of feasible policies.\mref{6,7} Use common positive prices \(q_{ts}\) for net receipts \(r_{jts}(\pi)\) at each date and state.}
+\[
+ v_j(\pi)=\sum_{t,s}q_{ts}r_{jts}(\pi),\qquad
+ V(\Pi)=\max_{\pi\in\Pi}\sum_{j\in\mathcal P} v_j(\pi).
+\]
+\theo{2}{\bi{划分越细，幻觉缺口不减}{The valuation gap under refinement}}
+\sr{定义幻觉缺口为各来源分别最优的估值之和，减去联合可兑现值。}
+{The valuation gap is the sum of the separate optima less the joint optimum.}
+\focus{\Omega_{\mathcal P}(\Pi)=\sum_{j\in\mathcal P}\max_{\pi\in\Pi}v_j(\pi)-V(\Pi)\ \ge 0.}
+\sr{缺口衡量这一划分下各项最优用途之间的冲突。缺口为零当且仅当所有来源有共同最优策略。固定价格与策略集，把 \(\mathcal P\) 细分为 \(\mathcal P'\)，若每项原收入在每个策略、日期和状态下都等于其子项之和，则 \(V\) 不变，且 \(\Omega_{\mathcal P'}\ge\Omega_{\mathcal P}\)。}
+{The gap depends on this partition. It vanishes exactly when one policy maximizes every source. Keep prices and policies fixed. If a finer partition \(\mathcal P'\) preserves each parent’s cash flow for every policy, date and state, then \(V\) is unchanged and \(\Omega_{\mathcal P'}\ge\Omega_{\mathcal P}\).}
+\pf\bi{取联合最优策略，缺口是各来源相对自身最优值的损失之和。每项非负，总和为零当且仅当各项均为零。对每个原来源 \(j\)，令 \(C_j\) 为其子项集。}{At a joint optimum the gap sums each source’s shortfall from its own maximum. Each term is nonnegative, so zero requires all to vanish. For each parent \(j\) with children \(C_j\),}
+\[
+ \max_{\pi\in\Pi} v_j(\pi)=\max_{\pi\in\Pi}\sum_{k\in C_j}v_k(\pi)
+ \le\sum_{k\in C_j}\max_{\pi\in\Pi}v_k(\pi).
+\]
+\sr{逐项求和，减去不变的 \(V\) 即得。等号成立当且仅当每组子项内部都有共同最优策略，各组可不同。}{Sum and subtract the unchanged \(V\). Equality holds exactly when each group has a common maximizer. Different groups may choose different policies.}
+\fact{同一笔钱，两种划分}{One receipt, two partitions}
+\sr{按方案 A、B 排列，单一来源 \((1,1)\) 拆为 \((1,0)+(0,1)\)，两种方案下都仍收 1。联合值仍为 1，缺口由 0 升至 1。比较缺口须沿用同一划分。}
+{Across A and B, split \((1,1)\) into \((1,0)+(0,1)\). Either policy still pays 1. Joint value stays at 1 while the gap rises from 0 to 1. Compare gaps using the same partition.}
+\fin{\bi{若 \(\Pi_0\subseteq\Pi_1\)，新增机会值为 \(G=V(\Pi_1)-V(\Pi_0)\ge0\)。扣除执行偏离新最优的损失 \(E\) 和额外成本 \(C\)，实际增益为 \(G-E-C\)。}{For \(\Pi_0\subseteq\Pi_1\), new opportunities are worth \(G=V(\Pi_1)-V(\Pi_0)\ge0\). Subtract the shortfall \(E\) from the new optimum and extra cost \(C\) to obtain the net gain \(G-E-C\).}}
